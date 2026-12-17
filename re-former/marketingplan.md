@@ -37,7 +37,7 @@ Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre 
 **Konsekvenser for Re-Former**
 - Instruktører på: hverdage kl. 9 + kl. 16–19, weekend kl. 9–10 (her er efterspørgslen bevist)
 - Skærm-klasser: kl. 5–8, frokost, kl. 20–21 – tider konkurrenten slet ikke dækker
-- Budskab: "Vi aflyser aldrig. Er instruktøren syg, kører klassen på skærm." (nævn ikke konkurrenten)
+- Budskab: "Er instruktøren syg, kører klassen på skærm." (skriv ikke "aldrig", hvis skærmene kan svigte) (nævn ikke konkurrenten)
 - Ca. 130 besøg/uge viser, at der allerede ER et reformermarked i Haderslev, og at det er begrænset af udbuddet
 
 **Markedet i Danmark (søgeresultater, ikke verificeret på kildesiderne)**
@@ -122,7 +122,7 @@ Konkurrent-anker: Fit&Sund+ Haderslev 599 kr./md (over 30) for fitness + ubegræ
 | ProRepubliQ Facebook-gruppe (ca. 2.000) | Varm | Opslag + video + "X af 200 tilbage" |
 | Meta-annoncer, lynformular | Kold, kvinder 25–60, Haderslev + 20 km | Lead → I ringer → salg i webshop |
 | Meta-annoncer, trafik til webshop | Varm (retargeting) | Direkte køb |
-| JydskeVestkysten: artikel | Hele byen | Pressemeddelelse "Danmarks første reformerstudie med klasse hver time" |
+| JydskeVestkysten: artikel | Hele byen | Pressemeddelelse "Nyt reformerstudie: ny klasse hver time fra kl. 5 til 22" (skriv ikke "Danmarks første", det er ikke verificeret) |
 | JydskeVestkysten: annonce | 45+ | Founding + julegave |
 | Plakater/skærme i Pro-centret | Medlemmer | QR-kode til webshop |
 | Personligt salg i centret | Medlemmer | Instruktører får en simpel pitch + tæller |
