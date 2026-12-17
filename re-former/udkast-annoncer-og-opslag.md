@@ -1,41 +1,82 @@
 # Re-Former – udkast til annoncer, lynformular og opslag
 
-Udkast 17/12-2026. **Intet er oprettet eller publiceret.** Kreativer godkendes én ad gangen af John.
+Udkast 17/12-2026 (opdateret med Johns beslutninger 17/12). **Intet er oprettet eller publiceret.** Kreativer godkendes én ad gangen af John.
 
 Pladsholdere der skal udfyldes før brug:
 - `[DATO]` = seneste åbningsdato vi lover (pengene-tilbage-garanti)
 - `[LINK]` = webshop-link (Flexybox)
 - `[ANTAL]` = rigtigt antal ledige founding-pladser (fra Flexybox, aldrig skønnet)
+- `[ANTAL PRO-MEDLEMMER]` = ProRepubliQ's medlemstal (verificeret i Flexybox). Skal altid stå som ProRepubliQ's tal, aldrig som Re-Formers
+- `[ÅRSKORT-PRIS]` = ny, billigere årskortpris (ikke fastsat)
 
-Gennemgående regler i teksterne: ingen konkurrenter nævnt, ingen anmeldelser/citater/statistik, kun ærlig knaphed, tekst på kreativ max 6 ord, motiver kun fra det rigtige studie (ingen stock, ingen AI, ingen vægtstænger).
+Priser (inkl. moms): Re-Former founding 349 kr./md (1.047 kr. for 3 mdr. forud, normalpris 449 kr.). Pro-medlemmer: +50 kr./md = 4 klasser, +100 kr./md = fri reformer. Begge steder for nye medlemmer: 645 kr./md. Gavekort 1.047 kr.
+
+Gennemgående regler i teksterne:
+- Ingen konkurrenter nævnt, ingen opfundne tal, citater eller anmeldelser, kun ærlig knaphed
+- Tekst på kreativ max 6 ord
+- Kernebudskaber: "Når det passer dig – ikke når det passer ind i en holdplan", "Klasser hver time fra kl. 5 til 22", "Vi aflyser aldrig". Instruktører nævnes ikke
+- **Lokalet er ikke færdigt, og maskinerne er ikke leveret.** Motiver er derfor ægte billeder/video af lokalet under ombygning (evt. med John i rummet). Ingen stock, ingen vægtstænger, intet der ligner færdige maskiner, vi ikke har
+- **AI-visualisering** af det færdige studie må kun bruges, hvis der står "Visualisering" tydeligt på selve billedet (fx øverste hjørne, læsbart i miniformat). Intet AI-billede må fremstå som det rigtige studie
 
 ---
 
-## 1. Kreativ-koncepter (8 stk.)
+## 1. Kreativ-koncepter (9 stk.)
 
-### Kreativ 1 – Fleksibilitet
-- **Tekst på billedet:** Reformer. Hver time. 5–22.
-- **Motiv:** Rækken af de 12 reformere fotograferet på langs i lokalet, tomt og pænt opsat. Gerne med et vægur eller storskærmen i baggrunden.
+### Kreativ 1 – Byggeriet (hovedmotiv)
+- **Tekst på billedet:** Her bygger vi byens flotteste reformerstudie (6 ord)
+- **Motiv:** Ægte foto af lokalet under ombygning: rå vægge, stiger, afdækning, godt lys. Gerne med John stående i rummet.
 - **Primærtekst:**
-  Ny reformer-klasse hver eneste time fra kl. 5 til 22.
-  Du træner, når det passer dig – ikke når holdplanen siger det.
+  Her bygger vi byens flotteste reformerstudie.
+  Klasser hver time fra kl. 5 til 22 – når det passer dig, ikke når det passer ind i en holdplan.
+  Bliv en af 200 founding members: 349 kr./md, låst i 12 måneder.
+- **Overskrift:** Re-Former åbner i januar
+- **CTA:** Få mere at vide (lynformular)
+- *Varianter af billedteksten: "Snart: byens flotteste reformerstudie" (5 ord) / "Her kommer 12 reformere" (4 ord).*
+
+### Kreativ 2 – John i rummet (video)
+- **Tekst på videoen:** Her kommer 12 reformere (4 ord)
+- **Motiv:** Selfie-video 15–30 sek. med John, der går rundt i lokalet under ombygning og peger: "Her kommer reformerne", "Her kommer skærmen". Optages på telefon, lodret.
+- **Talepunkter (Johns egne ord, ikke manus):** Her bygger vi byens flotteste reformerstudie. Klasser hver time fra kl. 5 til 22. Når det passer dig – ikke når det passer ind i en holdplan. Vi aflyser aldrig. 200 founding-pladser til juleaften.
+- **Primærtekst:**
+  Kom med ind i lokalet, hvor Re-Former bliver bygget lige nu.
+  Klasser hver time fra kl. 5 til 22. Vi aflyser aldrig.
+  200 founding-pladser – 349 kr./md, låst i 12 mdr.
+- **Overskrift:** Se hvor Re-Former bliver bygget
+- **CTA:** Tilmeld dig
+
+### Kreativ 3 – Fleksibilitet
+- **Tekst på billedet:** Reformer. Hver time. 5–22. (4 ord)
+- **Motiv:** Ægte foto af lokalet under ombygning, fotograferet på langs, så man ser størrelsen.
+- **Primærtekst:**
+  Reformer, når det passer dig – ikke når det passer ind i en holdplan.
+  Klasser hver time fra kl. 5 til 22.
   Bliv founding member: 349 kr./md, låst i 12 måneder.
 - **Overskrift:** Reformer, når det passer dig
 - **CTA:** Få mere at vide (lynformular)
 
-### Kreativ 2 – Morgen/aften (fleksibilitet, konkret)
-- **Tekst på billedet:** Kl. 5? Kl. 21? Ja.
-- **Motiv:** Studiet med lyset tændt i mørke (tidlig morgen eller aften), set udefra gennem vinduet eller inde fra døren. Fotograferes en mørk eftermiddag/morgen.
+### Kreativ 4 – Morgen/aften
+- **Tekst på billedet:** Kl. 5? Kl. 21? Ja. (5 ord)
+- **Motiv:** Lokalet under ombygning med lyset tændt i mørke, set udefra gennem vinduet. Fotograferes en mørk morgen/eftermiddag.
 - **Primærtekst:**
   Før arbejde, efter putning eller i frokostpausen.
-  Re-Former kører en ny klasse hver time fra 5 til 22.
+  Når det passer dig – ikke når det passer ind i en holdplan.
   200 founding-pladser til 349 kr./md.
 - **Overskrift:** Din tid. Din reformer.
 - **CTA:** Tilmeld dig
 
-### Kreativ 3 – Founding/prislås
-- **Tekst på billedet:** 200 pladser. Prislås 12 mdr.
-- **Motiv:** Nærbillede af én reformer (fjedre, rem eller carriage) i godt lys. Evt. en hånd der justerer fjedrene.
+### Kreativ 5 – "Vi aflyser aldrig"
+- **Tekst på billedet:** Aflyst? Aldrig. (2 ord)
+- **Motiv:** Ægte foto af lokalet under ombygning (fx væggen, hvor storskærmen skal hænge), eller klip fra video med John, der siger "Vi aflyser aldrig".
+- **Primærtekst:**
+  Hos Re-Former bliver din klasse aldrig aflyst.
+  Klasser hver time fra kl. 5 til 22 – du træner, som du har planlagt.
+  Founding: 349 kr./md, låst i 12 mdr.
+- **Overskrift:** Vi aflyser aldrig
+- **CTA:** Få mere at vide (lynformular)
+
+### Kreativ 6 – Founding/prislås
+- **Tekst på billedet:** 200 pladser. Prislås 12 mdr. (5 ord)
+- **Motiv:** Ægte foto af lokalet under ombygning, evt. med John. Alternativt AI-visualisering af det færdige studie med tydeligt "Visualisering" på billedet.
 - **Primærtekst:**
   Vi åbner Re-Former i januar og giver 200 founding members en særpris.
   349 kr./md – låst i 12 måneder. Normalpris bliver 449 kr.
@@ -43,60 +84,39 @@ Gennemgående regler i teksterne: ingen konkurrenter nævnt, ingen anmeldelser/c
 - **Overskrift:** Bliv en af de første 200
 - **CTA:** Få mere at vide (lynformular)
 
-### Kreativ 4 – Julegave
-- **Tekst på billedet:** Giv reformer i julegave
-- **Motiv:** Et printet gavekort med Re-Former-logo lagt på sædet af en reformer. Evt. med en enkel sløjfe. Fotograferes i studiet.
+### Kreativ 7 – Fællesskab
+- **Tekst på billedet:** Bliv del af fællesskabet (4 ord)
+- **Motiv:** Ægte foto fra ProRepubliQ's eget arkiv af medlemmer, der træner sammen (ingen vægtstænger). Ikke fra Re-Former, da studiet ikke er færdigt.
+- **Primærtekst:**
+  Som Re-Former-medlem bliver du en del af et stort fællesskab: ProRepubliQ, vores søsterbutik i samme bygning, har [ANTAL PRO-MEDLEMMER] medlemmer.
+  Reformer, når det passer dig. Klasser hver time fra kl. 5 til 22.
+  Vil du træne begge steder: 645 kr./md.
+- **Overskrift:** Reformer og et stort fællesskab
+- **CTA:** Få mere at vide (lynformular)
+- *Note: Tallet må kun stå som ProRepubliQ's medlemstal. Skriv aldrig "Re-Former har X medlemmer". Kun med verificeret tal, ellers slet sætningen med tallet.*
+
+### Kreativ 8 – Julegave
+- **Tekst på billedet:** Giv reformer i julegave (4 ord)
+- **Motiv:** Et printet gavekort med Re-Former-logo, fotograferet i lokalet under ombygning (fx på en stige eller i vindueskarmen), evt. med en enkel sløjfe.
 - **Primærtekst:**
   En julegave der ikke ender i skuffen.
-  Giv 3 måneders reformer-unlimited som founding member – 1.047 kr.
+  Giv 3 måneders fri reformer som founding member – 1.047 kr.
   Modtageren beholder prisen på 349 kr./md i 12 måneder.
-- **Overskrift:** Julegaven til hende der har alt
+- **Overskrift:** Den julegave hun selv ville vælge
 - **CTA:** Køb nu ([LINK])
-- *Note: Overskriften kan skiftes til "Den julegave hun selv ville vælge", hvis vi vil undgå at antage køn på modtageren.*
 
-### Kreativ 5 – "Vi aflyser aldrig"
-- **Tekst på billedet:** Aflyst? Aldrig.
-- **Motiv:** Storskærmen i lokalet med en klasse kørende, reformerne foran. Fotograferes/filmes når skærmen faktisk kører et program.
-- **Primærtekst:**
-  Hos Re-Former bliver din klasse ikke aflyst.
-  Er instruktøren syg, kører klassen på storskærm – du træner som planlagt.
-  Founding: 349 kr./md, låst i 12 mdr.
-- **Overskrift:** Din klasse kører. Altid.
-- **CTA:** Få mere at vide (lynformular)
-
-### Kreativ 6 – Instruktør + skærm (kvalitet)
-- **Tekst på billedet:** Instruktør eller storskærm. Du vælger.
-- **Motiv:** Kort video (10–15 sek.): først instruktør der viser en øvelse på reformer, derefter klip til storskærmen. Optages i studiet, med rigtig instruktør.
-- **Primærtekst:**
-  I de travle timer står en instruktør klar. Resten af døgnet guider storskærmen dig.
-  12 reformere i eget lokale i Haderslev.
-  200 founding-pladser – 349 kr./md.
-- **Overskrift:** Reformer pilates i Haderslev
-- **CTA:** Tilmeld dig
-- *Note: "travle timer" holdes bevidst vagt, indtil det er besluttet hvilke timer der er bemandet (åbent spørgsmål 4 i planen).*
-
-### Kreativ 7 – Sidste chance (salget lukker)
-- **Tekst på billedet:** Lukker juleaften kl. 12
-- **Motiv:** Samme lokalebillede som kreativ 1 (genkendelighed), men beskåret tættere. Ingen ny optagelse nødvendig.
+### Kreativ 9 – Sidste chance (med eller uden ægte antal)
+- **Tekst på billedet:** Lukker juleaften kl. 12 (4 ord) – eller [ANTAL] af 200 tilbage (4 ord), kun med ægte tal
+- **Motiv:** Samme lokalebillede som kreativ 1 (genkendelighed), beskåret tættere. Ingen ny optagelse nødvendig.
 - **Primærtekst:**
   Founding-salget lukker juleaften kl. 12 – derefter er det normalpris.
   349 kr./md låst i 12 måneder. 3 måneder betales nu (1.047 kr.).
   Pengene tilbage, hvis vi ikke åbner senest [DATO].
 - **Overskrift:** Sidste chance for founding-pris
 - **CTA:** Køb nu ([LINK])
+- *Note: [ANTAL]-varianten bruges kun, når tallet er opdateret fra Flexybox samme dag. Ændring af tal i en kørende annonce nulstiller Metas læring – lav hellere en ny annonce end at redigere den gamle.*
 
-### Kreativ 8 – Sidste chance med ægte antal (kun med rigtige tal)
-- **Tekst på billedet:** [ANTAL] af 200 tilbage
-- **Motiv:** En "founding-væg" i studiet (fx tavle eller væg hvor navne/numre sættes op), fotograferet med det reelle antal. Kun hvis væggen findes – ellers lokalebilledet fra kreativ 3.
-- **Primærtekst:**
-  Der er [ANTAL] founding-pladser tilbage, og salget lukker juleaften kl. 12.
-  349 kr./md, låst i 12 måneder.
-  Også som julegave.
-- **Overskrift:** [ANTAL] pladser tilbage
-- **CTA:** Køb nu ([LINK])
-- *Note: Bruges kun når [ANTAL] er opdateret fra Flexybox samme dag. Ændring af tal i en kørende annonce nulstiller Metas læring – lav hellere en ny annonce end at redigere den gamle.*
-
-**Forslag til godkendelsesrækkefølge:** 1 → 3 → 4 → 5 → 2 → 6 → 7 → 8 (fleksibilitet og founding først til lynformularen fra lørdag, julegave fra mandag, sidste chance onsdag).
+**Forslag til godkendelsesrækkefølge:** 1 → 2 → 3 → 6 → 5 → 8 → 7 → 4 → 9 (byggeri og video først til lynformularen fra lørdag, julegave fra mandag, sidste chance onsdag).
 
 ---
 
@@ -107,7 +127,7 @@ Gennemgående regler i teksterne: ingen konkurrenter nævnt, ingen anmeldelser/c
 **Intro-overskrift:** Bliv founding member hos Re-Former
 
 **Intro-tekst:**
-Re-Former åbner i januar med 12 reformere og en ny klasse hver time fra kl. 5 til 22.
+Her bygger vi byens flotteste reformerstudie. Re-Former åbner i januar med 12 reformere og klasser hver time fra kl. 5 til 22 – når det passer dig, ikke når det passer ind i en holdplan.
 De første 200 får 349 kr./md, låst i 12 måneder.
 Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt uforpligtende.
 
@@ -132,7 +152,7 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
    - Founding-plads som julegave
    - Begge dele
 
-*Note: Spørgsmål 3 bruges til at sende Pro-medlemmer til Pro-tilkøbet (+199 kr./md) i opkaldet. Annoncen selv nævner ikke ProRepubliQ, da Re-Former er selvstændigt brand – spørgsmålet er kun internt nyttigt. Kræver link til privatlivspolitik i formularen.*
+*Note: Spørgsmål 3 bruges til at tilbyde Pro-medlemmer prisstigen (+50 kr./md for 4 klasser, +100 kr./md for fri reformer) i opkaldet, og til at tilbyde nye "begge steder" for 645 kr./md (inkl. fordelsklubben med rabatter i byen). Kræver link til privatlivspolitik i formularen.*
 
 **Tak-skærm:**
 - **Overskrift:** Tak – vi ringer til dig
@@ -143,16 +163,17 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 
 ## 3. Opslag til ProRepubliQ's Facebook-gruppe (lør 19/12 – ons 23/12)
 
-*Gruppen er ProRepubliQ's egen, så her må koblingen gerne nævnes. Billede/video til hvert opslag skal være fra det rigtige studie.*
+*Gruppen er ProRepubliQ's egen, så her må koblingen gerne nævnes. Billeder/video: ægte fra lokalet under ombygning.*
 
 ### Lørdag 19/12 – Åbent salg
-> Nu er det officielt: Vi åbner **Re-Former** – et reformer pilates-studie med 12 reformere og en ny klasse hver time fra kl. 5 til 22.
+> Nu er det officielt: Vi bygger **Re-Former** – byens flotteste reformerstudie, med 12 reformere og klasser hver time fra kl. 5 til 22. [billede/video fra lokalet under ombygning]
 >
-> I de travle timer står en instruktør klar. Resten af tiden kører klassen på storskærm. Det betyder også, at vi aldrig aflyser.
+> Reformer, når det passer dig – ikke når det passer ind i en holdplan. Og vi aflyser aldrig.
 >
 > Vi åbner i januar og giver **200 founding members** en pris, der er låst i 12 måneder:
-> - Re-Former Unlimited: 349 kr./md (normalpris 449 kr.)
-> - Er du Pro-medlem: læg Re-Former Unlimited oven i for +199 kr./md
+> - Re-Former alene: 349 kr./md (normalpris 449 kr.)
+> - Er du Pro-medlem: +50 kr./md for 4 klasser om måneden eller +100 kr./md for fri reformer
+> - Ny og vil du have begge steder: 645 kr./md – inkl. vores fordelsklub med rabatter i byen
 >
 > Du betaler 3 måneder nu. Åbner vi ikke senest [DATO], får du alle pengene tilbage.
 > Salget lukker juleaften kl. 12.
@@ -165,7 +186,7 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 >
 > Kl. 5 før arbejde? Kl. 12 i frokostpausen? Kl. 21 når der er ro derhjemme?
 >
-> Hos Re-Former starter der en ny klasse hver time fra 5 til 22 – så du behøver aldrig vælge mellem holdplanen og hverdagen.
+> Hos Re-Former er der en klasse hver time fra 5 til 22. Når det passer dig – ikke når det passer ind i en holdplan.
 >
 > Skriv dit tidspunkt i kommentarerne 👇
 > Der er [ANTAL] founding-pladser tilbage: [LINK]
@@ -173,7 +194,7 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 ### Mandag 21/12 – Julegave + status
 > Mangler du stadig en julegave? 🎁
 >
-> Du kan give en founding-plads hos Re-Former som gavekort: 1.047 kr. for 3 måneders reformer-unlimited – og modtageren beholder prisen på 349 kr./md i 12 måneder.
+> Du kan give en founding-plads hos Re-Former som gavekort: 1.047 kr. for 3 måneders fri reformer – og modtageren beholder prisen på 349 kr./md i 12 måneder.
 >
 > Status lige nu: **[ANTAL] af 200 pladser tilbage.**
 >
@@ -181,12 +202,12 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 > Salget lukker juleaften kl. 12.
 
 ### Tirsdag 22/12 – Bag kulissen / "vi aflyser aldrig"
-> Et kig ind i Re-Former 👀 [video eller billeder fra lokalet]
+> Et kig ind i Re-Former 👀 [video med John i lokalet under ombygning]
 >
-> 12 reformere. Storskærm på væggen. Og et løfte: Vi aflyser aldrig. Er instruktøren syg, kører klassen på skærmen, og du træner som planlagt.
+> Her bygger vi byens flotteste reformerstudie. 12 reformere, klasser hver time fra 5 til 22. Og et løfte: Vi aflyser aldrig.
 >
 > Der er **[ANTAL] founding-pladser tilbage** til 349 kr./md, låst i 12 måneder.
-> Pro-medlemmer: +199 kr./md for unlimited oven i dit medlemskab.
+> Pro-medlemmer: +50 kr./md for 4 klasser, +100 kr./md for fri reformer.
 >
 > [LINK]
 
@@ -197,7 +218,8 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 >
 > **[ANTAL] af 200 pladser tilbage.**
 > - 349 kr./md, låst i 12 måneder
-> - Pro-medlemmer: +199 kr./md
+> - Pro-medlemmer: +50 kr./md (4 klasser) eller +100 kr./md (fri reformer)
+> - Begge steder for nye: 645 kr./md
 > - Gavekort: 1.047 kr. – kan nå at ligge under træet
 > - Pengene tilbage, hvis vi ikke åbner senest [DATO]
 >
@@ -207,17 +229,23 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 
 ## 4. Instagram story-tekster (max 8 ord)
 
-1. **Ny reformer-klasse hver time. Kl. 5–22.** (6 ord) – sticker: link til [LINK]
-2. **Kun 200 founding-pladser. Prisen låst 12 mdr.** (7 ord) – sticker: nedtælling til 24/12 kl. 12
-3. **Giv reformer i julegave. Lukker juleaften kl. 12.** (8 ord) – sticker: link til [LINK]
+1. **Her bygger vi byens flotteste reformerstudie.** (6 ord) – sticker: link til [LINK]
+2. **Reformer, når det passer dig. Kl. 5–22.** (7 ord) – sticker: link til [LINK]
+3. **Kun 200 founding-pladser. Prisen låst 12 mdr.** (7 ord) – sticker: nedtælling til 24/12 kl. 12
+4. **Giv reformer i julegave. Lukker juleaften kl. 12.** (8 ord) – sticker: link til [LINK]
 
-Motiv til stories: lodrette klip fra studiet (reformere, storskærm, fjedre tæt på). Ingen stock.
+Motiv til stories: lodrette klip fra lokalet under ombygning, gerne John der viser rundt. Ingen stock. AI-visualisering kun med "Visualisering" tydeligt på billedet.
 
 ---
 
 ## Ting John skal tage stilling til før brug
-1. `[DATO]` for pengene-tilbage-garantien – uden den kan kreativ 3, 7 og opslag lør/ons ikke bruges.
-2. Findes der billeder/video fra lokalet endnu? Alle motiver kræver optagelse i det rigtige studie.
-3. Hvilke timer er bemandet med instruktør? (Teksterne siger bevidst "i de travle timer".)
-4. Hvor hurtigt ringes lynformular-leads op? (Tak-skærmen skal love noget realistisk.)
-5. Moms/under-30-afklaring kan ændre prisen for under 30 – teksterne bruger pt. 349 kr. for alle.
+1. `[DATO]` for pengene-tilbage-garantien – uden den kan kreativ 6, 9 og opslag lør/ons ikke bruges.
+2. **Billeder/video af lokalet under ombygning:** John tager billeder og optager videoen (kreativ 2). Alle motiver kræver ægte optagelser fra rummet.
+3. **AI-visualisering:** Skal vi bruge en visualisering af det færdige studie (kreativ 6, avis, stories)? Hvis ja, mærkes den "Visualisering" på billedet. Hvis nej, bruges kun byggebilleder.
+4. `[ANTAL PRO-MEDLEMMER]`: verificeret medlemstal fra Flexybox. Uden tallet: brug "et stort fællesskab" uden tal.
+5. **Fællesskabet:** Hvad får et Re-Former-medlem konkret adgang til i ProRepubliQ-fællesskabet (fx Facebook-gruppen, events)? Det skal kunne forklares i opkaldet.
+6. **Fordelsklubben:** Er den i drift, og gælder den for "begge steder"-medlemmer? Teksterne nævner kun "rabatter i byen", ingen konkrete butikker.
+7. `[ÅRSKORT-PRIS]` er ikke brugt i annoncerne endnu. Skal årskortet med i opslagene, når prisen er fastsat?
+8. **"Vi aflyser aldrig"** er bekræftet af John. Instruktører er bevidst ikke nævnt.
+9. Hvor hurtigt ringes lynformular-leads op? (Tak-skærmen skal love noget realistisk.)
+10. Moms/under-30-afklaring kan ændre prisen for under 30 – teksterne bruger pt. 349 kr. for alle.

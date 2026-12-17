@@ -37,7 +37,7 @@ Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre 
 **Konsekvenser for Re-Former**
 - Instruktører på: hverdage kl. 9 + kl. 16–19, weekend kl. 9–10 (her er efterspørgslen bevist)
 - Skærm-klasser: kl. 5–8, frokost, kl. 20–21 – tider konkurrenten slet ikke dækker
-- Budskab: "Er instruktøren syg, kører klassen på skærm." (skriv ikke "aldrig", hvis skærmene kan svigte) (nævn ikke konkurrenten)
+- Budskab: "Vi aflyser aldrig." (besluttet af John 17/12; instruktører nævnes kun lidt) (nævn ikke konkurrenten)
 - Ca. 130 besøg/uge viser, at der allerede ER et reformermarked i Haderslev, og at det er begrænset af udbuddet
 
 **Markedet i Danmark (søgeresultater, ikke verificeret på kildesiderne)**
@@ -76,12 +76,13 @@ Konkurrent-anker: Fit&Sund+ Haderslev 599 kr./md (over 30) for fitness + ubegræ
 **Prisstigen (enkel for alle):** Pro 545 kr. → +50 kr. = 4 reformerklasser/md → +100 kr. = fri reformer. Årskort billigere (pris ikke fastsat). Fordelsklub med rabatter i byen følger med.
 
 ### Økonomi (uden moms, alle over 30)
-Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tallene herunder er fra før ændringen til +50/+100 og er forældede:
+Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 - Faste omkostninger ca. 36.000 kr./md: afskrivning 8.333 (300.000 kr./3 år), forrentning 1.500 (antaget 6 %), instruktører 15.600 (18 t/uge à 200 kr.), husleje 7.500, andet 3.000 (gæt)
 - Break-even ved 349 kr.: ca. 129 medlemmer
-- 200 founding med 75 Pro-tilkøb: 125 × 279 + 75 × 159 ≈ 46.850 kr./md → ca. +10.900 kr./md
+- Eksempel med ny prisstige: 125 founding à 349 + 60 Pro à +50 + 75 Pro à +100 ≈ 43.300 kr./md uden moms → ca. +7.400 kr./md (break-even ca. 99 founding)
+- Koncernvinkel: hvert NYT "begge steder"-medlem (645 kr.) ≈ +516 kr./md uden moms samlet for Pro + Re-Former
 - Hvert normalmedlem derefter (449 kr.) ≈ +359 kr./md direkte på bundlinjen
-- Kontant før åbning (200 founding, 75 Pro): ca. 125 × 1.047 + 75 × 597 ≈ 175.650 kr. inkl. moms
+- Kontant før åbning (125 founding + 75 Pro Unlimited à 300 kr.): ca. 153.400 kr. inkl. moms
 
 ### Moms – skal afklares med revisor inden salgsstart
 - 25 % moms på forbrugerpriser over 30 år

@@ -1,6 +1,6 @@
 # Re-Former – udkast til pressemeddelelse og avismateriale
 
-Status: UDKAST. Intet er sendt eller offentliggjort. Alt i [KANTEDE PARENTESER] skal udfyldes eller bekræftes af John. Citater markeret **FORSLAG** skal godkendes af John, før de bruges.
+Status: UDKAST (opdateret 17/12-2026). Intet er sendt eller offentliggjort. Alt i [KANTEDE PARENTESER] skal udfyldes eller bekræftes af John. Citater markeret **FORSLAG** er bygget på Johns egne formuleringer, men skal godkendes af John, før de bruges.
 
 ---
 
@@ -9,26 +9,27 @@ Status: UDKAST. Intet er sendt eller offentliggjort. Alt i [KANTEDE PARENTESER] 
 **Til: JydskeVestkysten, Haderslev-redaktionen**
 **Til offentliggørelse: straks, [DATO]**
 
-### Nyt reformerstudie i Haderslev: Ny klasse hver time fra kl. 5 til 22
+### Nyt reformerstudie i Haderslev: Klasser hver time fra kl. 5 til 22
 
-**Re-Former åbner i januar med 12 reformere og en klasse i gang hver time, hele dagen. Når der ikke er instruktør på, ledes klassen via store skærme. De første 200 medlemmer kan sikre sig en fast pris frem til juleaften.**
+**Re-Former forventer at åbne i januar med 12 reformere og en klasse hver time fra kl. 5 til 22. Klasserne kører på store skærme, så der bliver aldrig aflyst. De første 200 medlemmer kan sikre sig en fast pris frem til juleaften.**
 
-Haderslev får i januar 2027 et nyt reformer-pilatesstudie. Re-Former åbner med 12 reformere i et nyt lokale på [ADRESSE] og har åbent fra kl. 5 om morgenen til kl. 22 om aftenen alle ugens dage. Der starter en ny klasse på 40–45 minutter hver time.
+Haderslev får et nyt reformer-pilatesstudie. Re-Former er ved at blive bygget i et nyt lokale på [ADRESSE] og forventer at åbne i januar 2027 med 12 reformere. Der starter en klasse på 40–45 minutter hver time fra kl. 5 om morgenen til kl. 22 om aftenen alle ugens dage.
 
-I de mest besøgte tidsrum står en instruktør for klassen. Resten af dagen ledes træningen af instruktører på store skærme i lokalet, så man kan træne reformer tidligt om morgenen, i frokostpausen eller sent om aftenen.
+– **[FORSLAG]** Reformer skal være, når det passer dig – ikke når det passer ind i en holdplan. Derfor er der en klasse hver time, og du vælger selv, siger John [EFTERNAVN], der står bag Re-Former.
 
-– **[FORSLAG]** Mange vil gerne træne reformer, men skal få det til at passe med arbejde, børn og alt det andet. Derfor har vi vendt det om: Det er ikke dig, der skal passe til holdplanen. Der starter en klasse hver time, og du vælger selv, siger John [EFTERNAVN], der står bag Re-Former.
+Klasserne ledes via store skærme i lokalet. Det betyder, at man kan træne reformer tidligt om morgenen, i frokostpausen eller sent om aftenen, og at en klasse aldrig bliver aflyst.
 
-Konceptet med skærmledede klasser betyder også, at en klasse ikke aflyses, fordi instruktøren bliver syg. Så kører klassen på skærmen i stedet.
+– **[FORSLAG]** Vi aflyser aldrig. Når man har sat tiden af til at træne, skal der være en klasse, siger John [EFTERNAVN].
 
-– **[FORSLAG]** Det er et koncept, vi ikke har set andre steder i Danmark. Når man har sat tiden af til at træne, skal man kunne regne med, at der er en klasse, siger John [EFTERNAVN].
+Lokalet er stadig under ombygning[, og maskinerne er bestilt].
 
-Re-Former er et selvstændigt selskab, men ligger i samme bygning som fitnesscentret ProRepubliQ. Man kan derfor vælge at være medlem kun i reformerstudiet, kun i fitnesscentret eller begge steder.
+– **[FORSLAG]** Her bygger vi byens flotteste reformerstudie, siger John [EFTERNAVN].
+
+**Del af et stort fællesskab**
+Re-Former er et selvstændigt selskab, men ligger i samme bygning som fitnesscentret ProRepubliQ. Medlemmer af Re-Former bliver en del af fællesskabet omkring ProRepubliQ, der har [ANTAL PRO-MEDLEMMER] medlemmer. Man kan vælge at være medlem kun i reformerstudiet eller begge steder.
 
 **200 founding members**
-Inden åbningen sælger Re-Former 200 founding member-pladser til 349 kr. om måneden. Prisen er låst i 12 måneder fra åbningsdagen, og de første tre måneder betales ved tilmelding. Tilbuddet gælder til og med juleaften kl. 12 eller til de 200 pladser er solgt. Pladserne kan også købes som gavekort og gives som julegave.
-
-– **[FORSLAG]** Vi vil gerne belønne dem, der tror på os fra starten. De 200 første får en pris, vi ikke kommer til at tilbyde igen, siger John [EFTERNAVN].
+Inden åbningen sælger Re-Former 200 founding member-pladser til 349 kr. om måneden (normalpris 449 kr.). Prisen er låst i 12 måneder fra åbningsdagen, og de første tre måneder betales ved tilmelding. Vil man være medlem begge steder, koster det 645 kr. om måneden. Tilbuddet gælder til og med juleaften kl. 12 eller til de 200 pladser er solgt. Pladserne kan også købes som gavekort og gives som julegave.
 
 Den præcise åbningsdato offentliggøres [SENERE / DATO]. [Åbner studiet ikke senest [SENESTE ÅBNINGSDATO], får founding members hele beløbet tilbage.]
 
@@ -36,37 +37,38 @@ Tilmelding og gavekort: [LINK]
 
 **Fakta om Re-Former**
 - Reformer-pilatesstudie i Haderslev, [ADRESSE]
-- Åbner januar 2027, dato: [ÅBNINGSDATO]
+- Forventer at åbne i januar 2027, dato: [ÅBNINGSDATO]. Lokalet er under ombygning
 - 12 reformere i eget lokale
-- Åbent alle dage kl. 5–22, ny klasse (40–45 min.) hver time
-- Instruktør i de travleste tidsrum, skærmledede klasser resten af dagen
-- Medlemskab kun i Re-Former, kun i ProRepubliQ eller begge steder
-- Founding member: 349 kr./md. (inkl. moms), prislås 12 mdr., 3 mdr. betales ved tilmelding, 200 pladser, salg slutter 24. december kl. 12
+- Klasser hver time kl. 5–22 alle dage (40–45 min.), med instruktør eller på storskærm
+- Vi aflyser aldrig
+- Medlemmer bliver del af fællesskabet i ProRepubliQ (søsterbutik i samme bygning, [ANTAL PRO-MEDLEMMER] medlemmer)
+- Founding member: 349 kr./md. (inkl. moms, normalpris 449 kr.), prislås 12 mdr., 3 mdr. (1.047 kr.) betales ved tilmelding, 200 pladser, salg slutter 24. december kl. 12
+- Begge steder (ProRepubliQ + Re-Former): 645 kr./md.
 - Founding-plads kan købes som gavekort
 
 **Kontakt**
 John [EFTERNAVN], [TITEL], Re-Former
 Telefon: [TELEFON]
 Mail: [MAIL]
-Billeder kan rekvireres: [BILLEDLINK – ægte billeder af lokale/maskiner]
+Billeder kan rekvireres: [BILLEDLINK – ægte billeder af lokalet under ombygning. Evt. visualisering af det færdige studie, tydeligt mærket "Visualisering"]
 
-*(Brødtekst ca. 380 ord ekskl. faktaboks og kontakt.)*
+*(Brødtekst ca. 360 ord ekskl. faktaboks og kontakt.)*
 
 ---
 
 ## 2. Tre alternative vinkler til journalisten
 
 1. **Træning på dine tider**
-   "Reformer kl. 5 om morgenen: Nyt studie i Haderslev har en klasse i gang hver time"
-   Vinkel: Fleksibilitet for småbørnsforældre, skiftholdsarbejdere og pendlere. Kan gerne følges op med en morgenreportage kl. 5, når studiet åbner.
+   "Reformer kl. 5 om morgenen: Nyt studie i Haderslev har en klasse hver time"
+   Vinkel: Når det passer dig – ikke når det passer ind i en holdplan. Fleksibilitet for småbørnsforældre, skiftholdsarbejdere og pendlere. Kan følges op med en morgenreportage kl. 5, når studiet åbner.
 
-2. **Skærmen tager over, når instruktøren er syg**
+2. **"Vi aflyser aldrig"**
    "Her bliver timen aldrig aflyst: Haderslev-studie lader skærme lede reformertræningen"
-   Vinkel: Teknologi i træningen. Hvordan virker det, er det trygt, og hvad siger de første brugere (efter åbning).
+   Vinkel: Teknologi i træningen. Hvordan virker det, og hvad siger de første brugere (først efter åbning).
 
-3. **Lokal iværksætter satser i januar**
-   "200 pladser og en juleaftens-deadline: Haderslev-iværksætter åbner reformerstudie"
-   Vinkel: Erhvervshistorie om investering i et nyt træningstilbud i byen, founding-modellen og julegavekortet.
+3. **Byggeriet før åbningen**
+   "Her bygger de byens flotteste reformerstudie: 200 pladser og en juleaftens-deadline"
+   Vinkel: Reportage fra lokalet under ombygning med John. Erhvervshistorie om investering i et nyt træningstilbud, founding-modellen og julegavekortet.
 
 ---
 
@@ -76,9 +78,9 @@ Billeder kan rekvireres: [BILLEDLINK – ægte billeder af lokale/maskiner]
 
 Hej [JOURNALISTENS NAVN]
 
-I januar åbner Re-Former, et nyt reformer-pilatesstudie i Haderslev med 12 reformere og en ny klasse hver time fra kl. 5 til 22. Uden for de travleste timer ledes klasserne via store skærme, så en klasse aldrig aflyses pga. sygdom.
+I januar forventer vi at åbne Re-Former, et nyt reformer-pilatesstudie i Haderslev med 12 reformere og en klasse hver time fra kl. 5 til 22. Er der ikke en instruktør, kører klassen på storskærm, så vi aflyser aldrig.
 Frem til juleaften sælger vi 200 founding-pladser, også som julegave. Pressemeddelelse og fakta er vedhæftet.
-Du er velkommen til at komme forbi og se lokalet og maskinerne, og jeg stiller gerne op til interview.
+Du er velkommen til at komme forbi og se lokalet, mens vi bygger det om, og jeg stiller gerne op til interview.
 
 Venlig hilsen
 John [EFTERNAVN], Re-Former, [TELEFON]
@@ -87,14 +89,15 @@ John [EFTERNAVN], Re-Former, [TELEFON]
 
 ## 4. Avisannonce (fx 1/4 side)
 
-> **REFORMER. HVER TIME. KL. 5–22.**
+> **HER BYGGER VI BYENS FLOTTESTE REFORMERSTUDIE**
 >
-> Nyt reformerstudie i Haderslev åbner i januar.
-> 12 reformere. Ny klasse hver time. Vi aflyser aldrig.
+> Reformer, når det passer dig – ikke når det passer ind i en holdplan.
+> Klasser hver time kl. 5–22. Vi aflyser aldrig.
+> Bliv del af et stort fællesskab med ProRepubliQ's [ANTAL PRO-MEDLEMMER] medlemmer.
 > Bliv en af de 200 founding members – eller giv en plads i julegave.
 >
 > **349 kr./md. – prisen låst i 12 måneder**
-> *(3 mdr. betales ved tilmelding)*
+> *(3 mdr. betales ved tilmelding. Begge steder: 645 kr./md.)*
 >
 > **Kun 200 pladser. Salget slutter juleaften kl. 12.**
 >
@@ -103,7 +106,8 @@ John [EFTERNAVN], Re-Former, [TELEFON]
 > **RE-FORMER** · [ADRESSE], Haderslev
 
 Noter til layout:
-- Ét stort ægte billede af lokalet/en reformer (ingen stockfoto, ingen vægtstænger).
+- Ét stort ægte billede af lokalet under ombygning (ingen stockfoto, ingen vægtstænger). Overskriften står på billedet (6 ord).
+- Bruges en AI-visualisering af det færdige studie i stedet, skal "Visualisering" stå tydeligt på selve billedet. Intet AI-billede må fremstå som det rigtige studie.
 - Pris og deadline skal kunne ses på afstand. Resten må være småt.
 - Hvis refusionsgarantien er på plads, tilføj en linje: "Åbner vi ikke senest [DATO], får du pengene tilbage."
 
@@ -120,21 +124,22 @@ Noter til layout:
 | [ADRESSE] | Studiets adresse |
 | [ÅBNINGSDATO] / [SENERE / DATO] | Åbningsdato, eller hvornår den meldes ud |
 | [SENESTE ÅBNINGSDATO] | Seneste dato for refusionsgarantien (sætningen er i kantede parenteser – slet den, hvis garantien ikke er besluttet) |
+| [ANTAL PRO-MEDLEMMER] | ProRepubliQ's medlemstal. Skal være et verificeret tal fra Flexybox. Det skal altid fremgå, at tallet er ProRepubliQ's, ikke Re-Formers |
 | [LINK] / [QR-KODE] | Flexybox-webshop for Re-Former |
-| [BILLEDLINK] | Ægte billeder af lokale/maskiner |
+| [BILLEDLINK] | Ægte billeder af lokalet under ombygning (evt. mærket visualisering) |
 | [DATO] | Udsendelsesdato for pressemeddelelsen |
 | [JOURNALISTENS NAVN] | Modtager på JydskeVestkysten |
 
 ### Påstande der skal tjekkes, før noget sendes
-1. **"Et koncept, vi ikke har set andre steder i Danmark"** – ikke verificeret. Marketingplanen skriver "Danmarks første" (afsnit 1 og 4), men det er ikke dokumenteret. Brug kun den forsigtige formulering, og kun hvis John står inde for den. Brug ikke "Danmarks første".
-2. **Alle tre citater** er FORSLAG skrevet af Claude. John skal godkende eller omskrive dem.
-3. **Åbner i januar 2027** – holder det, når maskinernes levering ikke er bekræftet?
-4. **"Instruktør i de travleste tidsrum"** – hvilke timer er reelt bemandet ved åbning?
-5. **"Klasser aflyses aldrig"** – holder det også ved fx tekniske problemer med skærmene eller strømsvigt? Overvej "aflyses ikke pga. sygdom" som den præcise formulering (brugt i pressemeddelelsen; annoncen bruger den kortere "Vi aflyser aldrig").
-6. **Medlemskab "kun Re-Former, kun ProRepubliQ eller begge steder"** – er produkterne oprettet i Flexybox under Re-Formers CVR?
-7. **349 kr./md. inkl. moms** – moms og under-30-reglen er ikke afklaret med revisor (se marketingplanen afsnit 2). Prisen i pressen skal være den endelige forbrugerpris.
-8. **"3 mdr. betales ved tilmelding" og "prislås 12 mdr. fra åbningsdagen"** – bekræft, at det er de endelige vilkår.
-9. **Gavekort** – gyldighed, og hvad der sker, hvis åbningen udskydes, skal stå i vilkårene.
-10. **"Pris vi ikke kommer til at tilbyde igen"** (citat 3) – kun hvis John vil binde sig til det.
-11. **Skærmledede klasser "af instruktører på skærm"** – bekræft, at programmerne er instruktørvideoer (og at I har rettighederne til at bruge dem kommercielt).
-12. **Konkurrenter nævnes ikke** – tjekket: ingen konkurrent er nævnt i materialet.
+1. **Alle tre citater** er FORSLAG bygget på Johns egne formuleringer ("når det passer dig…", "vi aflyser aldrig", "byens flotteste reformerstudie"). John skal godkende dem som citater.
+2. **"Forventer at åbne i januar 2027"** – maskinerne er ikke leveret og lokalet er ikke færdigt. Holder januar? Ellers skriv "i begyndelsen af 2027".
+3. **"Maskinerne er bestilt"** (står i kantede parenteser) – bekræft, at de er bestilt, ellers slet bisætningen.
+4. **"Vi aflyser aldrig"** – bekræftet af John 17/12. Instruktører er bevidst ikke nævnt. Bekræft, at det også holder ved fx strømsvigt eller fejl på skærmene.
+5. **"Ledet via storskærm"** – bekræft, at programmerne er instruktørvideoer, og at I har rettighederne til at bruge dem kommercielt.
+6. **Fællesskabet** – hvad får et Re-Former-medlem konkret adgang til i ProRepubliQ-fællesskabet (fx Facebook-gruppe, events)? Skal kunne forklares, hvis journalisten spørger.
+7. **Medlemskab "kun Re-Former eller begge steder" (645 kr./md.)** – er produkterne oprettet i Flexybox under Re-Formers CVR?
+8. **349 kr./md. inkl. moms** – moms og under-30-reglen er ikke afklaret med revisor (se marketingplanen afsnit 2). Prisen i pressen skal være den endelige forbrugerpris.
+9. **"3 mdr. betales ved tilmelding", "prislås 12 mdr. fra åbningsdagen" og "normalpris 449 kr."** – bekræft, at det er de endelige vilkår.
+10. **Gavekort** – gyldighed, og hvad der sker, hvis åbningen udskydes, skal stå i vilkårene.
+11. **Visualisering** – bruges en AI-visualisering af det færdige studie, skal den mærkes "Visualisering" på billedet.
+12. **Konkurrenter nævnes ikke** – tjekket: ingen konkurrent er nævnt i materialet. Ingen tal, anmeldelser eller "Danmarks første"-påstande er brugt.
