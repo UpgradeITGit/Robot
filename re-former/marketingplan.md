@@ -62,18 +62,21 @@ Konkurrent-anker: Fit&Sund+ Haderslev 599 kr./md (over 30) for fitness + ubegræ
 | Produkt | Founding-pris | Betaling nu (3 mdr.) | Normalpris bagefter |
 |---|---|---|---|
 | Re-Former Founding Unlimited | 349 kr./md | 1.047 kr. | 449 kr. |
-| Pro-medlem + Re-Former Unlimited (max 75 af de 200 pladser) | +199 kr./md | 597 kr. | +249 kr. |
-| Begge steder, nye medlemmer (Pro + Re-Former) | 649 kr./md | 1.947 kr. | 749 kr. |
+| Pro-medlem + Re-Former Unlimited (Pro 545 → 645) | +100 kr./md | 300 kr. | +100 kr. (ændret 17/12 af John) |
+| Begge steder, nye medlemmer (Pro + Re-Former Unlimited) | 645 kr./md | 1.935 kr. | 645 kr. |
 | Julegave: Founding-plads som gavekort | 1.047 kr. | Betales nu, modtager aktiverer | – |
 
 ### Øvrige produkter
 | Produkt | Pris | Regel |
 |---|---|---|
-| Pro-medlem + 4 reformer/md | +99 kr./md | Max 1 fremtidig booking ad gangen; tæller ikke med i de 200 |
+| Pro-medlem + 4 reformer/md (Pro 545 → 595) | +50 kr./md | Max 1 fremtidig booking ad gangen; tæller ikke med i de 200 |
 | 10-klip (foreløbig) | 1.195 kr. | Gyldigt 4 mdr. |
 | Drop-in (foreløbig) | 129 kr. | |
 
+**Prisstigen (enkel for alle):** Pro 545 kr. → +50 kr. = 4 reformerklasser/md → +100 kr. = fri reformer. Årskort billigere (pris ikke fastsat). Fordelsklub med rabatter i byen følger med.
+
 ### Økonomi (uden moms, alle over 30)
+Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tallene herunder er fra før ændringen til +50/+100 og er forældede:
 - Faste omkostninger ca. 36.000 kr./md: afskrivning 8.333 (300.000 kr./3 år), forrentning 1.500 (antaget 6 %), instruktører 15.600 (18 t/uge à 200 kr.), husleje 7.500, andet 3.000 (gæt)
 - Break-even ved 349 kr.: ca. 129 medlemmer
 - 200 founding med 75 Pro-tilkøb: 125 × 279 + 75 × 159 ≈ 46.850 kr./md → ca. +10.900 kr./md
