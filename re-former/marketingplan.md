@@ -54,39 +54,31 @@ Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre 
 
 ---
 
-## 2. Prismodel (forslag)
+## 2. Prismodel (LÅST 17/12-2026)
 
-### Normalpriser (gælder efter founding-perioden)
-| Produkt | Pris/md | Indhold |
-|---|---|---|
-| Re-Former Unlimited | 699 kr. | Alle klasser, instruktør + skærm, kl. 5–22 |
-| Re-Former 8 | 499 kr. | 8 klasser/md |
-| Re-Former + Pro (begge steder) | 949 kr. | Unlimited reformer + Pro fitness/hold |
-| 10-klip | 1.295 kr. | Gyldigt 4 mdr. |
-| Drop-in | 149 kr. | Enkelt klasse |
+Konkurrent-anker: Fit&Sund+ Haderslev 599 kr./md (over 30) for fitness + ubegrænset reformer + åbent 04.30–23. Men kun ca. 18 reformerhold/uge, 13 % aflyst.
 
-### Tilkøb for eksisterende Pro-medlemmer
-| Produkt | Pris/md | Regel |
-|---|---|---|
-| Pro + Re-Former 4 | +149 kr. | 4 klasser/md, max 1 fremtidig booking ad gangen i prime time |
-| Pro + Re-Former Unlimited | +349 kr. | Svarer til "begge steder" (536 + 349 ≈ 885 kr.) |
-
-Hvorfor 149 og ikke 50–100 kr.: Med 4 klasser er det ca. 37 kr. pr. klasse. Det er stadig billigt nok til at være en no-brainer, men det kannibaliserer ikke Unlimited-salget, og det fylder ikke prime time med folk der næsten intet betaler.
-
-### Founding member (200 pladser, betales upfront)
-| Produkt | Founding-pris | Betaling nu | Normalpris bagefter |
+### Founding member (200 pladser, betales 3 mdr. upfront, prislås 12 mdr. fra åbningsdagen)
+| Produkt | Founding-pris | Betaling nu (3 mdr.) | Normalpris bagefter |
 |---|---|---|---|
-| Founding Unlimited | 499 kr./md i 12 mdr. | 3 mdr. upfront = 1.497 kr. | 699 kr. |
-| Founding for Pro-medlemmer (tilkøb Unlimited) | +249 kr./md i 12 mdr. | 3 mdr. upfront = 747 kr. | +349 kr. |
-| Julegave: Founding-plads som gavekort | 1.497 kr. | Betales nu, modtager aktiverer | – |
+| Re-Former Founding Unlimited | 349 kr./md | 1.047 kr. | 449 kr. |
+| Pro-medlem + Re-Former Unlimited (max 75 af de 200 pladser) | +199 kr./md | 597 kr. | +249 kr. |
+| Begge steder, nye medlemmer (Pro + Re-Former) | 649 kr./md | 1.947 kr. | 749 kr. |
+| Julegave: Founding-plads som gavekort | 1.047 kr. | Betales nu, modtager aktiverer | – |
 
-- Prislåsen på 12 mdr. **starter på åbningsdagen**, ikke på købsdagen
-- Founding-pladserne er nummererede ("Founding #001–#200") → eksklusivitet + ærlig knaphed
-- Ekstra founding-fordele uden kontantudgift: forhåndsbooking 48 timer før alle andre, navn på founding-væg i studiet, gratis introklasse til en ven
+### Øvrige produkter
+| Produkt | Pris | Regel |
+|---|---|---|
+| Pro-medlem + 4 reformer/md | +99 kr./md | Max 1 fremtidig booking ad gangen; tæller ikke med i de 200 |
+| 10-klip (foreløbig) | 1.195 kr. | Gyldigt 4 mdr. |
+| Drop-in (foreløbig) | 129 kr. | |
 
-**Økonomi ved 200 founding (worst case: alle over 30, fuld moms)**
-- Kontant før åbning: ca. 200 × 1.497 = ca. 300.000 kr. inkl. moms (mix med Pro-tilkøb trækker ned)
-- Løbende: 200 × 499 = 99.800 kr./md inkl. moms ≈ 79.840 kr. ekskl. moms
+### Økonomi (uden moms, alle over 30)
+- Faste omkostninger ca. 36.000 kr./md: afskrivning 8.333 (300.000 kr./3 år), forrentning 1.500 (antaget 6 %), instruktører 15.600 (18 t/uge à 200 kr.), husleje 7.500, andet 3.000 (gæt)
+- Break-even ved 349 kr.: ca. 129 medlemmer
+- 200 founding med 75 Pro-tilkøb: 125 × 279 + 75 × 159 ≈ 46.850 kr./md → ca. +10.900 kr./md
+- Hvert normalmedlem derefter (449 kr.) ≈ +359 kr./md direkte på bundlinjen
+- Kontant før åbning (200 founding, 75 Pro): ca. 125 × 1.047 + 75 × 597 ≈ 175.650 kr. inkl. moms
 
 ### Moms – skal afklares med revisor inden salgsstart
 - 25 % moms på forbrugerpriser over 30 år
