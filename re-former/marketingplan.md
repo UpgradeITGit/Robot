@@ -20,6 +20,26 @@ Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre 
 - Faste holdtider, kun med instruktør → ingen fleksibilitet kl. 5 eller kl. 21
 - Lokale priser i Haderslev: **ikke fundet**. Andre Fit&Sund-huse: 749 kr./md for "eksklusiv" med reformer (Brønshøj), 10 klip 995–1.000 kr. (se `prisresearch-raa.md`)
 
+**Fit&Sund Haderslev – primetime-analyse (alle reformerhold 18/11–17/12-2026, ca. 4 uger)**
+- 79 hold i alt ≈ 18 hold om ugen (ca. 2–3 om dagen). Resten af tiden er der ingen reformer
+- **10 af 79 hold aflyst (13 %)**
+- 535 deltagere ud af 759 pladser = **70 % belægning** ≈ 130 reformerbesøg om ugen
+- Fuldest (snit pr. hold, 11 pladser):
+  - Lør kl. 10: 100 % (fuldt alle 4 gange)
+  - Man kl. 16: 88 %
+  - Man kl. 9, søn kl. 9 og kl. 10: 84–85 %
+  - Man kl. 19, tir kl. 9: 80–82 %
+  - Ons kl. 18, tor kl. 19: 77–78 %
+- Svagest: tir kl. 16 (43 %), fre kl. 6 (48 %), fre kl. 10 (50 %)
+- Ingen hold kl. 5, kl. 7–8, ved frokost eller efter kl. 20
+- Forbehold: kun ca. 4 målinger pr. tidspunkt, og december kan afvige. Data viser bookinger, ikke unikke personer
+
+**Konsekvenser for Re-Former**
+- Instruktører på: hverdage kl. 9 + kl. 16–19, weekend kl. 9–10 (her er efterspørgslen bevist)
+- Skærm-klasser: kl. 5–8, frokost, kl. 20–21 – tider konkurrenten slet ikke dækker
+- Budskab: "Vi aflyser aldrig. Er instruktøren syg, kører klassen på skærm." (nævn ikke konkurrenten)
+- Ca. 130 besøg/uge viser, at der allerede ER et reformermarked i Haderslev, og at det er begrænset af udbuddet
+
 **Markedet i Danmark (søgeresultater, ikke verificeret på kildesiderne)**
 - Drop-in: 125–200 kr.
 - 10 klip: ca. 1.000–1.800 kr.
@@ -85,10 +105,11 @@ Hvorfor 149 og ikke 50–100 kr.: Med 4 klasser er det ca. 37 kr. pr. klasse. De
 **Kerneløfte (Re-Former, selvstændigt brand):**
 > Reformer, når det passer DIG. Ny klasse hver time fra 5 til 22.
 
-**Tre bærende argumenter**
+**Fire bærende argumenter**
 1. **Fleksibilitet:** ny klasse hver time, hele dagen. Ingen kamp om holdtider
 2. **Kvalitet:** 12 reformere i eget lokale, instruktører i prime time
 3. **Founding:** kun 200 pladser, prisen låst i 12 mdr.
+4. **Vi aflyser aldrig:** er instruktøren syg, kører klassen på skærm
 
 **Nævn aldrig konkurrenten i annoncer.** "Ny klasse hver time" vs. "faste holdtider" taler for sig selv.
 
@@ -97,6 +118,7 @@ Hvorfor 149 og ikke 50–100 kr.: Med 4 klasser er det ca. 37 kr. pr. klasse. De
 - "200 founding-pladser. Prislås 12 mdr."
 - "Giv reformer i julegave"
 - "Kun 200. Juleaften lukker vi."
+- "Aflyst? Aldrig."
 
 ---
 
