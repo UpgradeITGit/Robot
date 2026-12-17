@@ -119,3 +119,19 @@
 - https://www.bdo.dk/da-dk/faglig-info/skat-og-moms/skat-og-moms-2026/nye-momsregler-skaber-usikkerhed-om-traning-og-behandling
 - https://www.pwc.dk/da/artikler/2026/11/fradrag-for-motion-og-musikundervisning-gaelder-allerede-for-2026.html (fradrag for 30+, loft 1.750 kr 2026 / 1.800 kr 2027)
 - https://skat.dk/borger/fradrag/fradrag-for-motion-og-musikundervisning
+
+---
+## Tilføjet 17/12-2026: Fit&Sund Haderslev (skærmbillede fra John, goactivebooking.com, kl. 17.35)
+"Fit&Sund+ (O30 år) Haderslev – 599 DKK pr måned"
+- Alt i Fit&Sund-medlemskabet
+- Ubegrænset Reformer-træning & Block Therapy
+- 6 x Inbody målinger (kalenderår)
+- Endnu bredere udvalg af træningsoplevelser
+- Åbent 04.30–23 – træning når det passer dig
+- Morgenbrød for medlemmer ugentligt
+- Fri gæstetræning i hele landet
+- Stærkt fællesskab og høj kvalitet i alle huse
+- Administrationsgebyr: 8 kr.
+- Personlig opsætning til E-Fitness inkl. chiparmbånd 249,- (engangsbeløb)
+- "Du køber og booker i appen."
+Note: Ubegrænset reformer, men kun ca. 18 reformerhold/uge ifølge egen overvågning (18/11–17/12), 10 af 79 aflyst.
