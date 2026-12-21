@@ -4,7 +4,7 @@ Udkast 17/12-2026 (opdateret med Johns beslutninger 17/12). **Intet er oprettet 
 
 Pladsholdere der skal udfyldes før brug:
 - `[DATO]` = seneste åbningsdato vi lover (pengene-tilbage-garanti)
-- `[LINK]` = webshop-link (Flexybox)
+- `re-former.dk` = webshop-link (Flexybox)
 - `[ANTAL]` = rigtigt antal ledige founding-pladser (fra Flexybox, aldrig skønnet)
 - `[ANTAL PRO-MEDLEMMER]` = ProRepubliQ's medlemstal (verificeret i Flexybox). Skal altid stå som ProRepubliQ's tal, aldrig som Re-Formers
 - `[ÅRSKORT-PRIS]` = ny, billigere årskortpris (ikke fastsat)
@@ -103,7 +103,7 @@ Gennemgående regler i teksterne:
   Giv 3 måneders fri reformer som founding member – 1.047 kr.
   Modtageren beholder prisen på 349 kr./md i 12 måneder.
 - **Overskrift:** Den julegave hun selv ville vælge
-- **CTA:** Køb nu ([LINK])
+- **CTA:** Køb nu (re-former.dk)
 
 ### Kreativ 9 – Sidste chance (med eller uden ægte antal)
 - **Tekst på billedet:** Lukker juleaften kl. 12 (4 ord) – eller [ANTAL] af 200 tilbage (4 ord), kun med ægte tal
@@ -113,7 +113,7 @@ Gennemgående regler i teksterne:
   349 kr./md låst i 12 måneder. 3 måneder betales nu (1.047 kr.).
   Pengene tilbage, hvis vi ikke åbner senest [DATO].
 - **Overskrift:** Sidste chance for founding-pris
-- **CTA:** Køb nu ([LINK])
+- **CTA:** Køb nu (re-former.dk)
 - *Note: [ANTAL]-varianten bruges kun, når tallet er opdateret fra Flexybox samme dag. Ændring af tal i en kørende annonce nulstiller Metas læring – lav hellere en ny annonce end at redigere den gamle.*
 
 **Forslag til godkendelsesrækkefølge:** 1 → 2 → 3 → 6 → 5 → 8 → 7 → 4 → 9 (byggeri og video først til lynformularen fra lørdag, julegave fra mandag, sidste chance onsdag).
@@ -157,7 +157,7 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 **Tak-skærm:**
 - **Overskrift:** Tak – vi ringer til dig
 - **Tekst:** Vi ringer dig op hurtigst muligt [indsæt realistisk tid, fx "inden for 24 timer"]. Vil du sikre din plads med det samme, kan du købe direkte i webshoppen. Founding-salget lukker juleaften kl. 12.
-- **Knap:** Sikr din plads nu → [LINK]
+- **Knap:** Sikr din plads nu → re-former.dk
 
 ---
 
@@ -178,7 +178,7 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 > Du betaler 3 måneder nu. Åbner vi ikke senest [DATO], får du alle pengene tilbage.
 > Salget lukker juleaften kl. 12.
 >
-> Sikr din plads her: [LINK]
+> Sikr din plads her: re-former.dk
 > Spørgsmål? Skriv i kommentarerne 👇
 
 ### Søndag 20/12 (formiddag) – Fleksibilitet
@@ -189,7 +189,7 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 > Hos Re-Former er der en klasse hver time fra 5 til 22. Når det passer dig – ikke når det passer ind i en holdplan.
 >
 > Skriv dit tidspunkt i kommentarerne 👇
-> Der er [ANTAL] founding-pladser tilbage: [LINK]
+> Der er [ANTAL] founding-pladser tilbage: re-former.dk
 
 ### Mandag 21/12 – Julegave + status
 > Mangler du stadig en julegave? 🎁
@@ -198,7 +198,7 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 >
 > Status lige nu: **[ANTAL] af 200 pladser tilbage.**
 >
-> Gavekort og founding-pladser: [LINK]
+> Gavekort og founding-pladser: re-former.dk
 > Salget lukker juleaften kl. 12.
 
 ### Tirsdag 22/12 – Bag kulissen / "vi aflyser aldrig"
@@ -209,7 +209,7 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 > Der er **[ANTAL] founding-pladser tilbage** til 349 kr./md, låst i 12 måneder.
 > Pro-medlemmer: +50 kr./md for 4 klasser, +100 kr./md for fri reformer.
 >
-> [LINK]
+> re-former.dk
 
 ### Onsdag 23/12 – Sidste døgn
 > Sidste døgn ⏰
@@ -223,16 +223,16 @@ Udfyld formularen, så ringer vi dig op og fortæller dig mere. Det er helt ufor
 > - Gavekort: 1.047 kr. – kan nå at ligge under træet
 > - Pengene tilbage, hvis vi ikke åbner senest [DATO]
 >
-> [LINK]
+> re-former.dk
 
 ---
 
 ## 4. Instagram story-tekster (max 8 ord)
 
-1. **Her bygger vi byens flotteste reformerstudie.** (6 ord) – sticker: link til [LINK]
-2. **Reformer, når det passer dig. Kl. 5–22.** (7 ord) – sticker: link til [LINK]
+1. **Her bygger vi byens flotteste reformerstudie.** (6 ord) – sticker: link til re-former.dk
+2. **Reformer, når det passer dig. Kl. 5–22.** (7 ord) – sticker: link til re-former.dk
 3. **Kun 200 founding-pladser. Prisen låst 12 mdr.** (7 ord) – sticker: nedtælling til 24/12 kl. 12
-4. **Giv reformer i julegave. Lukker juleaften kl. 12.** (8 ord) – sticker: link til [LINK]
+4. **Giv reformer i julegave. Lukker juleaften kl. 12.** (8 ord) – sticker: link til re-former.dk
 
 Motiv til stories: lodrette klip fra lokalet under ombygning, gerne John der viser rundt. Ingen stock. AI-visualisering kun med "Visualisering" tydeligt på billedet.
 
