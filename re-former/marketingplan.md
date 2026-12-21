@@ -1,7 +1,7 @@
-# Re-Former – lanceringsplan: 200 founding members før nytårsaften
+# Re-Former – lanceringsplan: 200 founding members (nytårskampagne)
 
 Udarbejdet 17/12-2026 (torsdag). **Opdateret 21/12-2026 (mandag): John har besluttet, at vi IKKE sælger før jul – det er for sent. Kampagnen er flyttet til nytår: "Nytårsgave til dig selv".**
-Salgsstart: tidligst tirsdag 22/12, når webshoppen er klar. Deadline: nytårsaften 31/12 (torsdag), klokkeslæt ikke besluttet ([KLOKKESLÆT]).
+Salgsstart: tidligst tirsdag 22/12, når webshoppen er klar. **Salget lukker, når alle 200 pladser er solgt** (besluttet af John 21/12). Ingen dato. Knaphed bygger kun på ægte tal: "[ANTAL] af 200 tilbage" fra Flexybox.
 Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre andet står.
 
 ---
@@ -117,7 +117,8 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 - "Kl. 05? Kl. 21? Ja."
 - "200 pladser. Prislås 12 mdr."
 - "Nytårsgave til dig selv"
-- "Lukker nytårsaften"
+- "Kun 200 – først til mølle"
+- "[ANTAL] af 200 tilbage" (kun ægte tal fra Flexybox)
 - "Aflyst? Aldrig."
 
 ---
@@ -139,7 +140,7 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 
 ## 5. Dag-for-dag plan (ny, 21/12-2026: nytårskampagne)
 
-Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organisk, lille budget), hårdt tryk 27.–31./12 med "Nytårsgave til dig selv". Ingen planlagte opgaver søndag aften (27/12).
+Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organisk, lille budget), hårdt tryk 27.–31./12 med "Nytårsgave til dig selv", derefter fortsat salg ind i januar, til alle 200 er solgt. Ingen planlagte opgaver søndag aften (27/12).
 
 **Mandag 21/12 (i dag) – forberedelse, intet salg**
 - Beslutning: ingen salg før jul, kampagnen flyttes til nytår (John)
@@ -151,7 +152,7 @@ Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organ
 - Salgsmail til Pro-medlemmer: 24 timers forspring
 - Opslag 1 i Facebook-gruppen (teaser: "I morgen åbner vi for alle")
 - Pressemeddelelse sendes til JydskeVestkysten (nytårsforsæt-vinkel)
-- Er webshoppen ikke klar: alt rykker én dag, men deadline nytårsaften fastholdes
+- Er webshoppen ikke klar: alt rykker én dag (åbent salg dog ikke i julen – så søndag 27/12 formiddag)
 
 **Onsdag 23/12 – åbent salg**
 - Salget åbner for alle: opslag 2 i gruppen, Instagram
@@ -177,25 +178,29 @@ Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organ
 - Nye annoncer på det, der virker (ny annonce frem for at redigere kørende). Video fra lokalet
 - Opslag 5 i gruppen (bag kulissen / "Vi aflyser aldrig")
 
-**Onsdag 30/12 – sidste chance**
-- "Sidste chance"-mail til dem, der ikke har købt
-- Ekstra budget på retargeting, kreativ 09 ("Lukker nytårsaften")
+**Onsdag 30/12 – nytårsmail**
+- Nytårsmail ("Start 2027 på reformeren") til dem, der ikke har købt
+- Ekstra budget på retargeting, kreativ 08 ("Nytårsgave til dig selv") og kreativ 09 ("Kun 200 – først til mølle")
 
-**Torsdag 31/12 – nytårsaften: salget lukker**
-- SMS om morgenen: "Lukker i aften"
-- Opslag 6 i gruppen: "Sidste dag"
-- Salget lukker nytårsaften kl. [KLOKKESLÆT]. Annoncer stoppes, når salget lukker
-- Fredag 1/1: tak-opslag + "Founding-væggen er fuld" (eller ærligt antal). Rest-pladser: luk (troværdighed vejer tungere end forlængelse)
+**Torsdag 31/12 – nytårsaftensdag**
+- SMS om morgenen: "Godt nytår! Nytårsgave til dig selv … Kun 200 pladser, først til mølle"
+- Opslag 6 i gruppen: nytårshilsen + "[ANTAL] af 200 tilbage"
+- Ingen lukning – salget lukker, når alle 200 pladser er solgt
+
+**Januar – fortsætter, til alle 200 er solgt**
+- Ugentlig status "[ANTAL] af 200 tilbage" (kun ægte tal) i gruppe og nye annoncer
+- Nytårsforsæt-vinklen kører de første 1–2 uger af januar, derefter skiftes til åbning/byggeri ("Her bygger vi byens flotteste reformerstudie")
+- Salget lukker, når alle 200 pladser er solgt. Annoncer stoppes samme dag. Tak-opslag + "Founding-væggen er fuld"
 
 ### Tjekliste før salgsstart (opdateret 21/12)
-- [ ] [KLOKKESLÆT] for lukning nytårsaften besluttet
 - [ ] Webshop klar med alle produkter under Re-Formers CVR
 - [ ] Moms og under-30-regel afklaret med revisor
 - [ ] [SENESTE ÅBNINGSDATO] til pengene-tilbage-garantien
 - [ ] Gavekortets gyldighed og vilkår ved udskudt åbning
 - [ ] [ANTAL PRO-MEDLEMMER] verificeret i Flexybox
 - [ ] Kreativer godkendt af John (én ad gangen)
-- [ ] Alle juleaften-deadlines i mail, SMS, annoncer, presse er ændret til nytårsaften (gjort i udkastene 21/12)
+- [ ] Daglig optælling fra Flexybox klar, så "[ANTAL] af 200 tilbage" altid er et ægte tal
+- [ ] Alle juleaften-deadlines er fjernet fra mail, SMS, annoncer og presse – ingen dato; "Salget lukker, når alle 200 pladser er solgt" (gjort i udkastene 21/12)
 
 ---
 
@@ -237,3 +242,4 @@ Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organ
 5. Hvem ringer lynformular-leads op, og hvor hurtigt?
 6. Skal founding også gælde årsmedlemmer på Pro (de har betalt forud)?
 7. Under-30-pris: separat pris eller samme pris for alle?
+8. Er webshoppen klar tirsdag 22/12?

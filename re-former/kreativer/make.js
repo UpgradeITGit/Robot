@@ -27,7 +27,7 @@ const K=[
  {n:'07-faellesskab',bg:C.deep,html:`<div class="ph"><span>FOTO: ægte medlemmer i ProRepubliQ</span></div><div class="shade"></div>${L(1)}
   <h1 style="position:relative;font-size:150px;color:${C.cream}">Bliv del af <em style="color:${C.rose}">fællesskabet</em></h1>`},
  {n:'08-nytaarsgave',bg:C.deep,html:`${L(1)}<h1 style="font-size:165px;color:${C.cream}">Nytårsgave<br><em style="color:${C.rose}">til dig selv</em></h1>${F('Founding member · 349 kr./md',C.rose)}`},
- {n:'09-sidste-chance',bg:C.rose,html:`${L(0)}<h1 style="font-size:165px;color:${C.brown}">Lukker<br><em style="color:${C.mid}">nytårsaften</em></h1>`},
+ {n:'09-kun-200',bg:C.rose,html:`${L(0)}<h1 style="font-size:165px;color:${C.brown}">Kun 200<br><em style="color:${C.mid}">først til mølle</em></h1>`},
 ];
 (async()=>{
  const b=await chromium.launch(); const p=await b.newPage({viewport:{width:1080,height:1080},deviceScaleFactor:1});
