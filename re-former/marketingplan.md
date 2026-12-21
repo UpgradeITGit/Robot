@@ -1,6 +1,7 @@
-# Re-Former – lanceringsplan: 200 founding members før juleaften
+# Re-Former – lanceringsplan: 200 founding members før nytårsaften
 
-Udarbejdet 17/12-2026 (torsdag). Deadline: juleaften 24/12 (torsdag) = 7 dage.
+Udarbejdet 17/12-2026 (torsdag). **Opdateret 21/12-2026 (mandag): John har besluttet, at vi IKKE sælger før jul – det er for sent. Kampagnen er flyttet til nytår: "Nytårsgave til dig selv".**
+Salgsstart: tidligst tirsdag 22/12, når webshoppen er klar. Deadline: nytårsaften 31/12 (torsdag), klokkeslæt ikke besluttet ([KLOKKESLÆT]).
 Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre andet står.
 
 ---
@@ -17,7 +18,7 @@ Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre 
 **Fit&Sund Haderslev – jeres egen holdovervågning (18/11–17/12-2026)**
 - 11 reformere pr. hold, holdtyper Basis/Classic/Fit/Power/Øvehold
 - Typisk 5–9 bookede ud af 11. Sjældent fuldt (lørdag kl. 10 er undtagelsen)
-- Faste holdtider, kun med instruktør → ingen fleksibilitet kl. 5 eller kl. 21
+- Faste holdtider, kun med instruktør → ingen fleksibilitet kl. 05 eller kl. 21
 - Lokale priser i Haderslev: **ikke fundet**. Andre Fit&Sund-huse: 749 kr./md for "eksklusiv" med reformer (Brønshøj), 10 klip 995–1.000 kr. (se `prisresearch-raa.md`)
 
 **Fit&Sund Haderslev – primetime-analyse (alle reformerhold 18/11–17/12-2026, ca. 4 uger)**
@@ -27,16 +28,16 @@ Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre 
 - Fuldest (snit pr. hold, 11 pladser):
   - Lør kl. 10: 100 % (fuldt alle 4 gange)
   - Man kl. 16: 88 %
-  - Man kl. 9, søn kl. 9 og kl. 10: 84–85 %
-  - Man kl. 19, tir kl. 9: 80–82 %
+  - Man kl. 09, søn kl. 09 og kl. 10: 84–85 %
+  - Man kl. 19, tir kl. 09: 80–82 %
   - Ons kl. 18, tor kl. 19: 77–78 %
-- Svagest: tir kl. 16 (43 %), fre kl. 6 (48 %), fre kl. 10 (50 %)
-- Ingen hold kl. 5, kl. 7–8, ved frokost eller efter kl. 20
+- Svagest: tir kl. 16 (43 %), fre kl. 06 (48 %), fre kl. 10 (50 %)
+- Ingen hold kl. 05, kl. 07–08, ved frokost eller efter kl. 20
 - Forbehold: kun ca. 4 målinger pr. tidspunkt, og december kan afvige. Data viser bookinger, ikke unikke personer
 
 **Konsekvenser for Re-Former**
-- Instruktører på: hverdage kl. 9 + kl. 16–19, weekend kl. 9–10 (her er efterspørgslen bevist)
-- Skærm-klasser: kl. 5–8, frokost, kl. 20–21 – tider konkurrenten slet ikke dækker
+- Instruktører på: hverdage kl. 09 + kl. 16–19, weekend kl. 09–10 (her er efterspørgslen bevist)
+- Skærm-klasser: kl. 05–08, frokost, kl. 20–21 – tider konkurrenten slet ikke dækker
 - Budskab: "Vi aflyser aldrig." (besluttet af John 17/12; instruktører nævnes kun lidt) (nævn ikke konkurrenten)
 - Ca. 130 besøg/uge viser, at der allerede ER et reformermarked i Haderslev, og at det er begrænset af udbuddet
 
@@ -48,7 +49,7 @@ Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre 
 - Skærmledet reformer i ubemandede timer: ingen danske eksempler fundet → **I er formentlig først i Danmark**
 
 **Re-Former-kapacitet**
-- 12 reformere × 17 klasser om dagen (kl. 5–21) = 204 pladser/dag ≈ 6.100 pladser/md
+- 12 reformere × 17 klasser om dagen (kl. 05–21) = 204 pladser/dag ≈ 6.100 pladser/md
 - 200 founding members à ca. 10 besøg/md = ca. 2.000 pladser → ca. 1/3 af kapaciteten
 - Flaskehalsen er **prime time** (06–08 og 16–19 = ca. 5 klasser × 12 = 60 pladser/dag), ikke den samlede kapacitet
 
@@ -64,7 +65,7 @@ Konkurrent-anker: Fit&Sund+ Haderslev 599 kr./md (over 30) for fitness + ubegræ
 | Re-Former Founding Unlimited | 349 kr./md | 1.047 kr. | 449 kr. |
 | Pro-medlem + Re-Former Unlimited (Pro 545 → 645) | +100 kr./md | 300 kr. | +100 kr. (ændret 17/12 af John) |
 | Begge steder, nye medlemmer (Pro + Re-Former Unlimited) | 645 kr./md | 1.935 kr. | 645 kr. |
-| Julegave: Founding-plads som gavekort | 1.047 kr. | Betales nu, modtager aktiverer | – |
+| Gavekort: Founding-plads til en anden (sekundært, ikke julegave) | 1.047 kr. | Betales nu, modtager aktiverer | – |
 
 ### Øvrige produkter
 | Produkt | Pris | Regel |
@@ -99,7 +100,9 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 ## 3. Budskab og positionering
 
 **Kerneløfte (Re-Former, selvstændigt brand):**
-> Reformer, når det passer DIG. Ny klasse hver time fra 5 til 22.
+> Reformer, når det passer DIG. Ny klasse hver time fra kl. 05 til 22.
+
+**Kampagnevinkel (fra 21/12):** "Nytårsgave til dig selv" – nytårsforsættet, der faktisk passer ind i din kalender, fordi der er en klasse hver time kl. 05–22. Gavekort til andre nævnes højst én gang som sekundær mulighed ("eller giv den til en, du holder af"), aldrig som julegave.
 
 **Fire bærende argumenter**
 1. **Fleksibilitet:** ny klasse hver time, hele dagen. Ingen kamp om holdtider
@@ -110,10 +113,11 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 **Nævn aldrig konkurrenten i annoncer.** "Ny klasse hver time" vs. "faste holdtider" taler for sig selv.
 
 **Ultrakorte annoncetekster (læsbare i miniformat):**
-- "Reformer. Hver time. 5–22."
-- "200 founding-pladser. Prislås 12 mdr."
-- "Giv reformer i julegave"
-- "Kun 200. Juleaften lukker vi."
+- "Reformer hver time. 05–22."
+- "Kl. 05? Kl. 21? Ja."
+- "200 pladser. Prislås 12 mdr."
+- "Nytårsgave til dig selv"
+- "Lukker nytårsaften"
 - "Aflyst? Aldrig."
 
 ---
@@ -126,49 +130,72 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 | ProRepubliQ Facebook-gruppe (ca. 2.000) | Varm | Opslag + video + "X af 200 tilbage" |
 | Meta-annoncer, lynformular | Kold, kvinder 25–60, Haderslev + 20 km | Lead → I ringer → salg i webshop |
 | Meta-annoncer, trafik til webshop | Varm (retargeting) | Direkte køb |
-| JydskeVestkysten: artikel | Hele byen | Pressemeddelelse "Nyt reformerstudie: ny klasse hver time fra kl. 5 til 22" (skriv ikke "Danmarks første", det er ikke verificeret) |
-| JydskeVestkysten: annonce | 45+ | Founding + julegave |
+| JydskeVestkysten: artikel | Hele byen | Pressemeddelelse "Nyt reformerstudie: ny klasse hver time fra kl. 05 til 22" (nytårsforsæt-vinkel) (skriv ikke "Danmarks første", det er ikke verificeret) |
+| JydskeVestkysten: annonce | 45+ | Founding + nytårsgave til dig selv |
 | Plakater/skærme i Pro-centret | Medlemmer | QR-kode til webshop |
 | Personligt salg i centret | Medlemmer | Instruktører får en simpel pitch + tæller |
 
 ---
 
-## 5. Dag-for-dag plan
+## 5. Dag-for-dag plan (ny, 21/12-2026: nytårskampagne)
 
-**Torsdag 17/12 (i dag)**
-- Godkend priser og founding-model
-- Ring til revisor om moms og under-30-reglen
-- Bestil Flexybox-produkter (eller opret dem selv) under Re-Formers CVR
+Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organisk, lille budget), hårdt tryk 27.–31./12 med "Nytårsgave til dig selv". Ingen planlagte opgaver søndag aften (27/12).
 
-**Fredag 18/12**
-- Webshop-produkter live: Founding Unlimited, Founding Pro-tilkøb, Gavekort
-- Mail + SMS til alle Pro-medlemmer: "I får 24 timer før alle andre"
-- Pressemeddelelse til JydskeVestkysten
-- Første 3–4 kreativer til godkendelse (én ad gangen)
+**Mandag 21/12 (i dag) – forberedelse, intet salg**
+- Beslutning: ingen salg før jul, kampagnen flyttes til nytår (John)
+- Webshop-produkter gøres klar: Founding Unlimited, Founding Pro-tilkøb (+50/+100), Gavekort
+- Revisor/moms og CVR i Flexybox afklares, inden noget sælges
+- Kreativer 01, 03–09 til godkendelse (én ad gangen)
 
-**Lørdag 19/12**
-- Åbent salg: Facebook-gruppe, Instagram, Meta-kampagne (lynformular + retargeting)
+**Tirsdag 22/12 – salgsstart for Pro-medlemmer (kun hvis webshoppen er klar)**
+- Salgsmail til Pro-medlemmer: 24 timers forspring
+- Opslag 1 i Facebook-gruppen (teaser: "I morgen åbner vi for alle")
+- Pressemeddelelse sendes til JydskeVestkysten (nytårsforsæt-vinkel)
+- Er webshoppen ikke klar: alt rykker én dag, men deadline nytårsaften fastholdes
+
+**Onsdag 23/12 – åbent salg**
+- Salget åbner for alle: opslag 2 i gruppen, Instagram
+- Meta-kampagne starter (lynformular + retargeting), lavt dagsbudget
 - Opkald på leads samme dag
 
-**Søndag 20/12**
-- Kun organisk opslag om formiddagen. Ingen planlagte opgaver søndag aften
+**Torsdag 24/12 – fredag 25/12 – lørdag 26/12 – rolig jul**
+- Kun organisk: opslag 3 i gruppen d. 25/12 eller 26/12 (rolig tone, "nytårsgave til dig selv")
+- Annoncer kører på lille budget, ingen ændringer i kørende annoncer
+- Ingen mails, ingen SMS, ingen opkald
 
-**Mandag 21/12**
-- Status: "X af 200 solgt" i gruppe og annoncer (kun ægte tal)
-- Julegave-vinkel skrues op: "Sidste chance for en julegave der ikke ender i skuffen"
-- Avisannonce (hvis artikel ikke er kommet)
+**Søndag 27/12 – tryk starter**
+- Formiddag: påmindelsesmail (alternativ: mandag 28/12 morgen) + opslag 4 i gruppen
+- Budget skrues op på nytårsvinklen (kreativ 08). Planlæg ændringer om formiddagen, ikke om aftenen
+- **Ingen planlagte opgaver søndag aften**
 
-**Tirsdag 22/12**
-- Nye kreativer på det, der virker. Video fra lokalet/maskinerne
-- Personlig opringning til Pro-medlemmer, der har åbnet mail men ikke købt
+**Mandag 28/12**
+- Status "[ANTAL] af 200 tilbage" (kun ægte tal fra Flexybox)
+- Opkald til Pro-medlemmer, der har åbnet mailen men ikke købt
+- Avisannonce (hvis artiklen ikke er kommet)
 
-**Onsdag 23/12**
-- "Sidste døgn"-mail + SMS + opslag
-- Ekstra budget på retargeting
+**Tirsdag 29/12**
+- Nye annoncer på det, der virker (ny annonce frem for at redigere kørende). Video fra lokalet
+- Opslag 5 i gruppen (bag kulissen / "Vi aflyser aldrig")
 
-**Torsdag 24/12 kl. 12**
-- Founding-salg lukker. Tak-opslag + "Founding-væggen er fuld"
-- Rest-pladser (hvis nogen): beslut om I forlænger til nytår eller lukker (anbefaling: luk, troværdighed vejer tungere)
+**Onsdag 30/12 – sidste chance**
+- "Sidste chance"-mail til dem, der ikke har købt
+- Ekstra budget på retargeting, kreativ 09 ("Lukker nytårsaften")
+
+**Torsdag 31/12 – nytårsaften: salget lukker**
+- SMS om morgenen: "Lukker i aften"
+- Opslag 6 i gruppen: "Sidste dag"
+- Salget lukker nytårsaften kl. [KLOKKESLÆT]. Annoncer stoppes, når salget lukker
+- Fredag 1/1: tak-opslag + "Founding-væggen er fuld" (eller ærligt antal). Rest-pladser: luk (troværdighed vejer tungere end forlængelse)
+
+### Tjekliste før salgsstart (opdateret 21/12)
+- [ ] [KLOKKESLÆT] for lukning nytårsaften besluttet
+- [ ] Webshop klar med alle produkter under Re-Formers CVR
+- [ ] Moms og under-30-regel afklaret med revisor
+- [ ] [SENESTE ÅBNINGSDATO] til pengene-tilbage-garantien
+- [ ] Gavekortets gyldighed og vilkår ved udskudt åbning
+- [ ] [ANTAL PRO-MEDLEMMER] verificeret i Flexybox
+- [ ] Kreativer godkendt af John (én ad gangen)
+- [ ] Alle juleaften-deadlines i mail, SMS, annoncer, presse er ændret til nytårsaften (gjort i udkastene 21/12)
 
 ---
 
@@ -186,7 +213,7 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 
 ## 7. Mål og tælling
 
-- 200 founding i alt, fordelt fx: 80 fra Pro-medlemmer (tilkøb), 90 nye, 30 gavekort
+- 200 founding i alt, fordelt fx: 80 fra Pro-medlemmer (tilkøb), 100 nye, 20 gavekort (forslag til fordeling, ikke en prognose; gavekort er nu sekundært)
 - Daglig optælling fra Flexybox (salg pr. produkt) – kan sættes op som automatisk morgenrapport
 - KPI'er: salg pr. dag, cost pr. lead, lead→salg %, mail-åbning/klik
 

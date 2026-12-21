@@ -21,13 +21,13 @@ const K=[
  {n:'01-byggeriet',bg:C.deep,html:`<div class="ph"><span>FOTO: rummet under ombygning</span></div><div class="shade"></div>${L(1)}
   <div style="position:relative;color:${C.cream}"><div class="eb" style="color:${C.rose}">Her bygger vi</div><h1 style="font-size:135px">Byens flotteste <em style="color:${C.rose}">reformer&shy;studie</em></h1></div>${F('Åbner i januar',C.rose)}`},
  {n:'03-hver-time',bg:C.cream,html:`${L(0)}<div style="color:${C.brown}"><h1 style="font-size:120px">Reformer <em style="color:${C.mid}">hver&nbsp;time</em></h1><h1 style="font-size:270px;letter-spacing:-.04em;margin-top:10px">05–22</h1></div>`},
- {n:'04-kl5-kl21',bg:C.deep,html:`${L(1)}<h1 style="font-size:180px;color:${C.cream}">Kl. 5?<br>Kl. 21?<br><em style="color:${C.rose}">Ja.</em></h1>`},
+ {n:'04-kl5-kl21',bg:C.deep,html:`${L(1)}<h1 style="font-size:180px;color:${C.cream}">Kl. 05?<br>Kl. 21?<br><em style="color:${C.rose}">Ja.</em></h1>`},
  {n:'05-aflyst-aldrig',bg:C.rose,html:`${L(0)}<h1 style="font-size:220px;color:${C.brown}">Aflyst?<br><em style="color:${C.mid}">Aldrig.</em></h1>`},
  {n:'06-founding',bg:C.brown,html:`${L(1)}<div style="color:${C.cream}"><h1 style="font-size:330px;color:${C.rose};letter-spacing:-.03em;line-height:.8">200</h1><h1 style="font-size:105px;margin-top:20px">pladser.<br>Prislås <em style="color:${C.rose}">12 mdr.</em></h1></div>`},
  {n:'07-faellesskab',bg:C.deep,html:`<div class="ph"><span>FOTO: ægte medlemmer i ProRepubliQ</span></div><div class="shade"></div>${L(1)}
   <h1 style="position:relative;font-size:150px;color:${C.cream}">Bliv del af <em style="color:${C.rose}">fællesskabet</em></h1>`},
- {n:'08-julegave',bg:C.deep,html:`${L(1)}<h1 style="font-size:165px;color:${C.cream}">Giv reformer<br>i <em style="color:${C.rose}">julegave</em></h1>${F('Founding member · gavekort',C.rose)}`},
- {n:'09-sidste-chance',bg:C.rose,html:`${L(0)}<h1 style="font-size:165px;color:${C.brown}">Lukker<br><em style="color:${C.mid}">juleaften</em><br>kl. 12</h1>`},
+ {n:'08-nytaarsgave',bg:C.deep,html:`${L(1)}<h1 style="font-size:165px;color:${C.cream}">Nytårsgave<br><em style="color:${C.rose}">til dig selv</em></h1>${F('Founding member · 349 kr./md',C.rose)}`},
+ {n:'09-sidste-chance',bg:C.rose,html:`${L(0)}<h1 style="font-size:165px;color:${C.brown}">Lukker<br><em style="color:${C.mid}">nytårsaften</em></h1>`},
 ];
 (async()=>{
  const b=await chromium.launch(); const p=await b.newPage({viewport:{width:1080,height:1080},deviceScaleFactor:1});
