@@ -267,10 +267,13 @@ new IntersectionObserver((es,ob)=>es.forEach(e=>{if(e.isIntersecting){e.target.c
 /* sløret løftes */
 const f=document.getElementById('founding');
 const dots=document.getElementById('dots');
-const SKREVET_OP=190; /* antal, der har skrevet sig op – ret tallet her */
-document.getElementById('antal').textContent=SKREVET_OP;
-f.style.setProperty('--fyld',Math.min(100,SKREVET_OP/2)+'%');
-for(let i=0;i<200;i++){const d=document.createElement('i');if(i<SKREVET_OP)d.className='on';d.style.transitionDelay=(1.1+i*6/1000)+'s';dots.appendChild(d)}
+let SKREVET_OP=190; /* reservetal, hvis tælleren ikke svarer – hentes ellers automatisk */
+for(let i=0;i<200;i++){const d=document.createElement('i');d.style.transitionDelay=(1.1+i*6/1000)+'s';dots.appendChild(d)}
+function visAntal(n){SKREVET_OP=n;document.getElementById('antal').textContent=n.toLocaleString('da-DK');
+  f.style.setProperty('--fyld',Math.min(100,n/2)+'%');
+  dots.querySelectorAll('i').forEach((d,i)=>d.classList.toggle('on',i<n))}
+visAntal(SKREVET_OP);
+fetch('/api/taeller.php',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.tilmeldte>0)visAntal(j.tilmeldte)}).catch(()=>{});
 new IntersectionObserver((es,ob)=>es.forEach(e=>{if(e.isIntersecting){f.classList.add('open');ob.disconnect()}}),{threshold:.25}).observe(f);
 document.getElementById('lift').addEventListener('click',()=>setTimeout(()=>f.classList.add('open'),400));
 
@@ -301,7 +304,7 @@ form.addEventListener('submit',async ev=>{
     if(v.okmail)body.append('field[222][]','Mail');
     if(v.oksms)body.append('field[222][]','SMS');
     await fetch(AC_URL,{method:'POST',mode:'no-cors',body});
-    form.reset();msg.classList.add('ok');msg.textContent='Du er med i puljen! Vi giver dig besked om pris, åbning og lodtrækning.';visDel();
+    form.reset();msg.classList.add('ok');visAntal(SKREVET_OP+1);msg.textContent='Du er med i puljen! Vi giver dig besked om pris, åbning og lodtrækning.';visDel();
   }catch(e){msg.classList.add('err');msg.textContent='Noget gik galt. Prøv igen om lidt.'}
   btn.disabled=false;btn.textContent='Skriv mig op – gratis';
 });

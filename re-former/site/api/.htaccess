@@ -1,0 +1,4 @@
+# Skjul config og cache
+<FilesMatch "^(taeller-config\.php|taeller-config\.eksempel\.php|\.taeller-cache\.json)$">
+  Require all denied
+</FilesMatch>
