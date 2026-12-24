@@ -9,37 +9,22 @@ Status 24/12-2026: Felterne i ActiveCampaign er oprettet. Resten er klar som udk
 4. Ved lodtrækningen tæller scriptet `lodtraekning/lodtraekning.py`: begge får +1 lod (højst 3 ekstra pr. person).
 5. Ingen ekstra lodder for at dele, tagge eller like – kun når veninden selv skriver sig op (Metas regler).
 
-## Hvad er lavet i ActiveCampaign (24/12)
-- Felt **221 "Re-Former: Henvist af"** (skjult, %REFORMER_HENVIST_AF%), knyttet til liste 48.
-- Felt **222 "Re-Former: Samtykke"** (afkrydsning), knyttet til liste 48. Mangler sine 2 valgmuligheder (Mail / SMS) – kræver Johns ja.
-- Intet er sendt, og formular 133 på re-former.dk er ikke ændret endnu.
+## Hvad er lavet (24/12)
+- **ActiveCampaign:** felter 221 "Henvist af", 222 "Samtykke" (Mail/SMS, frivilligt) og 223 "Min veninde-kode", alle knyttet til liste 48 og lagt på formular 133. Knaptekst "Skriv mig op – gratis", takketekst "Du er med i puljen!". Backup af den gamle formular: backup/ac-form-133-foer-2026-12-24.json.
+- **Ny hjemmeside** (site/index.html, backup af den gamle i backup/):
+  - Tekst: lodtrækning, "alle har samme chance", "Få din veninde med". "Skynd dig" er fjernet.
+  - Samtykke er nu 2 frivillige afkrydsninger (mail/SMS) – man kan være med i puljen uden.
+  - Linket `?ref=KODE` huskes og sendes med som "Henvist af".
+  - Hver ny tilmeldt får sin egen kode og ser straks sit link med knapperne "Send til en veninde" (åbner telefonens del-menu/SMS) og "Kopiér link".
+  - Testet lokalt i browser uden at sende noget til ActiveCampaign.
+- **Lodtrækningsscriptet** matcher både kontakt-ID (links i mails) og veninde-koder (links fra hjemmesiden).
 
-## Det mangler (i rækkefølge)
-1. **Valgmuligheder i samtykkefeltet:** "Ja tak, nyheder på mail" og "Ja tak, nyheder på SMS" (ikke sat på forhånd, frivillige).
-2. **Formular 133** (AC → Websites → Forms → "Re-Former – Founding member"):
-   - Tilføj felt "Re-Former: Henvist af" (skjult) og "Re-Former: Samtykke".
-   - Knaptekst: **Skriv mig op – gratis**
-   - Takketekst: **Du er med i puljen! Tjek din mail – der ligger dit personlige veninde-link. I får begge et ekstra lod.**
-3. **Linket skal fylde det skjulte felt.** Læg dette lille script på re-former.dk lige efter formularens embed-kode
-   (erstat 221 hvis feltets navn i formularen er et andet – tjek med "Inspicér" på feltet):
-   ```html
-   <script>
-   (function(){
-     var ref = new URLSearchParams(location.search).get('ref');
-     if(!ref || !/^\d{1,9}$/.test(ref)) return;
-     try{ localStorage.setItem('rf_ref', ref); }catch(e){}
-     var t = setInterval(function(){
-       var f = document.querySelector('._form_133 input[name="field[221]"]');
-       if(f){ f.value = ref; clearInterval(t); }
-     }, 300);
-     setTimeout(function(){ clearInterval(t); }, 15000);
-   })();
-   </script>
-   ```
-   Test: åbn `re-former.dk/?ref=TESTID`, tilmeld en testadresse, tjek at feltet "Henvist af" står på kontakten.
-4. **Velkomstmailen (automation 415)** får en boks med veninde-linket (tekst nedenfor) – så får alle nye linket automatisk.
-5. **Mail til de ca. 190 allerede tilmeldte** med deres link (tekst nedenfor). Sendes først når 1–4 er testet.
-6. **Måling:** ugentligt tal for antal tilmeldte med "Henvist af" udfyldt.
+## Det mangler
+1. **Upload site/index.html til Simply.com** (webhotellet for re-former.dk) – erstat den nuværende index.html. Kun den ene fil skal skiftes.
+2. **Test live:** åbn re-former.dk/?ref=test1234 på mobilen, skriv dig op med en testadresse, og tjek i AC at "Henvist af" = test1234 og "Min veninde-kode" er udfyldt.
+3. **Velkomstmailen (automation 415):** boks med veninde-link (tekst nedenfor).
+4. **Mail til de ca. 190 allerede tilmeldte** med deres link (tekst nedenfor).
+5. Tallet "190 er med i puljen" står fast i siden (SKREVET_OP) – ret det løbende.
 
 ## Tekster (udkast)
 

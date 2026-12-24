@@ -2,7 +2,8 @@
 """RE·FORMER founding-lodtrækning – rækkefølge blandt alle tilmeldte.
 
 Input: CSV eksporteret fra ActiveCampaign liste 48 med kolonnerne
-  id, email, tilmeldt (YYYY-MM-DD), henvist_af (kontakt-ID eller tom), status (1 = aktiv)
+  id, email, tilmeldt (YYYY-MM-DD), henvist_af (kontakt-ID eller veninde-kode, eller tom),
+  min_kode (veninde-kode fra re-former.dk, eller tom), status (1 = aktiv)
 Regler (besluttet 24/12-2026, kan justeres i REGLER nedenfor):
   - Alle aktive tilmeldte har 1 lod.
   - +1 lod for tilmelding før TIDLIG_FRIST.
@@ -29,8 +30,10 @@ def lodder(rows):
     for i, r in aktive.items():
         if r["tilmeldt"] < TIDLIG_FRIST:
             ekstra[i] += 1
+    kode = {(r.get("min_kode") or "").strip().lower(): i for i, r in aktive.items() if (r.get("min_kode") or "").strip()}
     for i, r in aktive.items():
         ref = (r.get("henvist_af") or "").strip()
+        ref = kode.get(ref.lower(), ref)
         if ref and ref != i and ref in aktive and aktive[ref]["tilmeldt"] <= r["tilmeldt"]:
             ekstra[ref] += 1
             ekstra[i] += 1
