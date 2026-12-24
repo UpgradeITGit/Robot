@@ -64,3 +64,15 @@ Emne: **Få din veninde med – I får begge et ekstra lod**
 ## Åbne punkter
 - Revisor: gevinstafgift (17,5 % ved præmier over 750 kr.) – gælder det "1 md. gratis" og/eller selve retten til en founding-plads?
 - Må der sendes veninde-mail til de 190, som skrev sig op uden særskilt samtykke? Min vurdering er, at en mail om deres egen plads i puljen ligger tæt på det, de bad om, men det er ikke sikkert – tjek med advokat/revisor hvis du er i tvivl.
+
+## Status 24/12 kl. ca. 11:30 – sendt og rettet
+
+- **Mail til alle tilmeldte (liste 48) er sendt:** kampagne 717 "Re-Former: Få din veninde med (24/12)", besked 857.
+  - Afsender: RE·FORMER Studio Haderslev <haderslev@re-former.dk>, svar til samme adresse.
+  - Leveret: 192 af 192.
+  - Personligt link: `https://re-former.dk/?ref=%SUBSCRIBERID%` (kontakt-ID). Testet i preview: rendrede som `?ref=2662` for en rigtig kontakt.
+- **Velkomstmailen (automation 415, kampagne 710) er rettet:**
+  - "Kun 200 founding members" → "Du er med i puljen" + lodtræknings-tekst.
+  - Ny sektion "Få din veninde med" med knap og udskrevet link `?ref=%SUBSCRIBERID%`.
+  - "kl. 5" → "kl. 05".
+- **Lodtrækning:** `lodtraekning.py` matcher `ref` mod både kontakt-ID og `min_kode` (fra hjemmesidens del-knap). Begge slags links tæller.
