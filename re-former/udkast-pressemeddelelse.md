@@ -1,5 +1,120 @@
 # Re-Former – udkast til pressemeddelelse og avismateriale
 
+# PULJEFASE – gælder nu (opdateret 24/12-2026)
+
+**Status:** UDKAST. Intet er sendt eller offentliggjort. Alt i [KANTEDE PARENTESER] skal udfyldes eller bekræftes af John. Citater markeret **[FORSLAG]** bygger på Johns egne formuleringer og skal godkendes af John, før de bruges.
+
+**Johns beslutning 24/12:** De 200 founding-pladser fordeles ved lodtrækning blandt alle tilmeldte. Ingen venteliste, ingen "først til mølle". Ingen pris og ingen åbningsdato i materialet – de meldes ud tættere på åbningen.
+JydskeVestkysten har allerede skrevet om RE·FORMER (se `plan-flere-tilmeldte.md`, tiltag 8). Dette er derfor en **opfølgning** – fx når maskinerne ankommer, eller man 4/1 (nytårsforsæt-vinkel).
+
+---
+
+## P1. Pressemeddelelse (puljeversion)
+
+**Til: JydskeVestkysten, Haderslev-redaktionen**
+**Til offentliggørelse: straks, [DATO]**
+
+### Alle har samme chance: Nyt reformerstudie i Haderslev trækker lod om 200 founding-pladser
+
+**RE·FORMER Studio Haderslev forventer at åbne i januar med 12 reformere og en klasse hver time fra kl. 05 til 22. De 200 founding-pladser bliver fordelt ved lodtrækning blandt alle, der har skrevet sig op – uanset hvornår de skrev sig op. Det er gratis at være med.**
+
+Der er ingen kø og ingen venteliste til de første pladser i Haderslevs nye reformer-pilatesstudie. RE·FORMER, som er ved at blive bygget på [ADRESSE], trækker i stedet lod om sine 200 founding-pladser blandt alle, der har skrevet sig op på studiets hjemmeside.
+
+– **[FORSLAG]** Vi ville ikke have, at det kun er dem, der er hurtigst på tasterne, der får en plads. Derfor har alle, der skriver sig op, samme chance, siger John [EFTERNAVN], der står bag RE·FORMER.
+
+[Indtil nu har [ANTAL TILMELDTE] skrevet sig op.] *(Kun et ægte tal fra ActiveCampaign liste 48 samme dag – ellers slettes sætningen.)*
+
+Det er gratis og uforpligtende at skrive sig op. Dem, der trækkes ud, får tilbudt en founding-plads, når salget åbner. Pris og åbningsdato bliver meldt ud tættere på åbningen.
+
+**Få din veninde med**
+Tilmeldte kan sende et personligt link til en veninde. Skriver hun sig op via linket, får de begge et ekstra lod. Man kan højst få tre ekstra lodder.
+
+– **[FORSLAG]** Reformer er sjovere sammen. Derfor belønner vi, at man tager en veninde med, siger John [EFTERNAVN].
+
+**En klasse hver time**
+RE·FORMER får 12 reformere og en klasse på 40–45 minutter hver time fra kl. 05 til 22 alle ugens dage. Klasserne kan ledes via store skærme i lokalet, så en klasse aldrig bliver aflyst.
+
+– **[FORSLAG]** Reformer skal være, når det passer dig – ikke når det passer ind i en holdplan. Og vi aflyser aldrig, siger John [EFTERNAVN].
+
+RE·FORMER er et selvstændigt selskab i samme bygning som fitnesscentret ProRepubliQ. Lokalet er stadig under ombygning[, og maskinerne er bestilt].
+
+Tilmelding: re-former.dk · Betingelser for lodtrækningen: [BETINGELSER]
+
+**Fakta om RE·FORMER**
+- Reformer-pilatesstudie i Haderslev, [ADRESSE]. Forventer at åbne i januar 2027. Lokalet er under ombygning
+- 12 reformere i eget lokale
+- Klasser hver time kl. 05–22 alle dage (40–45 min.)
+- Vi aflyser aldrig
+- 200 founding-pladser, fordelt ved lodtrækning blandt alle tilmeldte. Gratis og uforpligtende at være med
+- Ekstra lod, når en veninde selv skriver sig op via ens personlige link (højst tre ekstra lodder)
+- Pris og åbningsdato meldes ud tættere på åbningen
+
+**Kontakt**
+John [EFTERNAVN], [TITEL], RE·FORMER
+Telefon: [TELEFON] · Mail: [MAIL]
+Billeder: [BILLEDLINK – ægte billeder af lokalet under ombygning]
+
+---
+
+## P2. Vinkler til journalisten (puljefasen)
+
+1. **"Ingen kø – lodtrækning om pladserne"**: Hvorfor et nyt studie vælger lodtrækning frem for "først til mølle". Hvem står bag, og hvordan bliver det trukket?
+2. **"Maskinerne er landet"** (kun når de faktisk ankommer): Reportage, når reformerne bæres ind. Fotomulighed.
+3. **"Reformer kl. 05"**: Træning på dine tider – en klasse hver time fra 05 til 22, og vi aflyser aldrig.
+
+---
+
+## P3. Følgemail til journalisten
+
+**Emne:** Opfølgning: RE·FORMER trækker lod om 200 founding-pladser
+
+Hej [JOURNALISTENS NAVN]
+
+Tak for omtalen af RE·FORMER. Der er nyt: Vi fordeler de 200 founding-pladser ved lodtrækning blandt alle, der har skrevet sig op – uanset hvornår. Det er gratis at være med, og tager man en veninde med, får man et ekstra lod.
+Pressemeddelelse og fakta er vedhæftet. Du er velkommen til at komme forbi og se lokalet, mens vi bygger, og jeg stiller gerne op til interview.
+
+Venlig hilsen
+John [EFTERNAVN], RE·FORMER, [TELEFON]
+
+---
+
+## P4. Avisannonce (puljeversion, fx 1/4 side)
+
+> **200 PLADSER. ALLE HAR SAMME CHANCE.**
+>
+> Her bygger vi byens flotteste reformerstudie.
+> Reformer, når det passer dig – ikke når det passer ind i en holdplan.
+> Klasser hver time kl. 05–22. Vi aflyser aldrig.
+>
+> Vi trækker lod om de 200 founding-pladser blandt alle, der skriver sig op.
+> **Skriv dig op – det er gratis.** Få din veninde med, så får I begge et ekstra lod.
+>
+> [QR-KODE] re-former.dk · Betingelser: [BETINGELSER]
+>
+> **RE·FORMER** Studio Haderslev · [ADRESSE]
+
+Layout: stort logo, ét stort ægte billede af lokalet under ombygning. Ingen pris, ingen dato, ingen stockfoto, ingen vægtstænger.
+
+---
+
+## P5. Skal bekræftes før brug (puljefasen)
+1. Alle citater er **[FORSLAG]** og skal godkendes af John.
+2. "Forventer at åbne i januar 2027" – holder januar? Ellers "i begyndelsen af 2027".
+3. "Maskinerne er bestilt" – bekræft eller slet.
+4. [ANTAL TILMELDTE] – kun ægte tal fra liste 48 samme dag.
+5. Betingelserne for lodtrækningen skal være skrevet og ligge online ([BETINGELSER]), før pressemeddelelsen sendes. Spørg revisor/advokat om lodtrækningen (gevinstafgift, om en founding-plads tæller som gevinst).
+6. Tæller det tidlige lod (før 1/1) med i "højst tre ekstra lodder"? Det tidlige lod er ikke nævnt i pressemeddelelsen, fordi den tidligst sendes efter jul og måske efter 1/1.
+7. Ingen konkurrenter nævnt, ingen "Danmarks første", ingen opfundne tal.
+
+---
+---
+
+# ARKIV – salgsfase (bruges ikke nu)
+
+*Alt herunder er skrevet til salg med pris (349 kr. osv.), webshop og "først til mølle" (17/12 og 21/12-2026). Det må ikke bruges i puljefasen. Gemmes til salgsfasen.*
+
+## Re-Former – udkast til pressemeddelelse og avismateriale – salgsfase
+
 Status: UDKAST (opdateret 21/12-2026: julevinkel og juleaften-deadline fjernet; ny vinkel er nytår/nytårsforsæt. Founding-salget lukker, når alle 200 pladser er solgt – ingen dato). Intet er sendt eller offentliggjort. Alt i [KANTEDE PARENTESER] skal udfyldes eller bekræftes af John. Citater markeret **FORSLAG** er bygget på Johns egne formuleringer, men skal godkendes af John, før de bruges.
 
 ---

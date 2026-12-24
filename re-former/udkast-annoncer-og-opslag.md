@@ -1,5 +1,233 @@
 # Re-Former – udkast til annoncer, lynformular og opslag
 
+# PULJEFASE – gælder nu (opdateret 24/12-2026)
+
+**Status:** Udkast. Intet er oprettet, udgivet eller ændret i Meta, ActiveCampaign eller andre systemer. Kreativer godkendes én ad gangen af John. Den kørende founding-annonce røres ikke – nye annoncer bygges som nye, slukkede annoncesæt (følg `meta-annoncer-aendringstjek` før noget bygges).
+
+**Johns beslutning 24/12:** De 200 founding-pladser fordeles ved **lodtrækning blandt alle tilmeldte**. Ingen venteliste, ingen "først til mølle". Fasen er "Skriv dig op – gratis" uden pris og uden åbningsdato.
+
+**Regler for alle tekster i puljefasen**
+- Ingen pris (ingen 349/449/645 kr., +50/+100 kr., 1.047 kr.), ingen "prislås", ingen "Køb nu"/"Sikr din plads", ingen webshop, ingen pengene-tilbage-garanti, ingen åbningsdato.
+- Aldrig "først til mølle", "[ANTAL] af 200 tilbage", "salget lukker" eller "venteliste".
+- "200 founding-pladser" er sandt og fast. "Alle har samme chance" – det er ligegyldigt, hvornår man skriver sig op.
+- Man "trækkes ud til en founding-plads" (retten til at købe den, når salget åbner). Skriv aldrig, at man "vinder en plads", og lov ikke noget, der ikke er besluttet.
+- Ekstra lod: kun når en veninde **selv skriver sig op via dit personlige link** (I får begge ét ekstra lod), og ved tilmelding før 1/1-2027 (ét ekstra lod). Højst 3 ekstra lodder pr. person.
+- Skriv altid **"send til en veninde"** – aldrig "del for at deltage", "tag en ven i kommentarerne" eller "like og del". Ekstra lod gives aldrig for deling, like, tag eller kommentar (Metas regler).
+- Gratis og uforpligtende. Link til betingelser for lodtrækningen i hver annonce/opslag (`[BETINGELSER]`). I betingelserne: "Lodtrækningen er ikke sponsoreret af eller tilknyttet Meta, Facebook eller Instagram."
+- Kernebudskaber, der stadig gælder: "Vi aflyser aldrig", "Når det passer dig – ikke når det passer ind i en holdplan", "Klasser hver time fra kl. 05 til 22" (altid to cifre). Ingen konkurrentnavne, ingen opfundne tal, citater eller anmeldelser.
+- Lokalet er ikke færdigt, maskinerne er ikke leveret: kun ægte billeder/video fra rummet under ombygning. Ingen stock, ingen vægtstænger, ingen AI-billeder som "det færdige studie".
+- CTA-knap: **Tilmeld dig**. Tekst på kreativer: ultrakort, læsbar ved ca. 100 px. Stort logo. re-former.dk nederst.
+
+Pladsholdere: `[LINK]` = tilmeldingssiden på re-former.dk (eller lynformular), `[BETINGELSER]` = link til betingelser for lodtrækningen, `[PERSONLIGT LINK]` = den tilmeldtes eget henvisningslink (flettefelt).
+
+---
+
+## P1. Kreativer i puljefasen
+
+Tegnet i `kreativer/` (1080×1080, `node make.js`). Logoet er gjort markant større på alle kreativer 24/12.
+
+### Kreativ 10 – Puljen (`10-puljen.png`) – HOVEDVINKEL
+- **Tekst på billedet:** 200 pladser · Alle har samme chance · re-former.dk
+- **Primærtekst:**
+  Vi åbner RE·FORMER i januar og har 200 founding-pladser.
+  Dem trækker vi lod om blandt alle, der har skrevet sig op. Det er ligegyldigt, hvornår du skriver dig op – alle har samme chance.
+  Skriv dig op – det er gratis og uforpligtende.
+  Betingelser: [BETINGELSER]
+- **Overskrift:** 200 pladser. Alle har samme chance.
+- **CTA:** Tilmeld dig
+
+### Kreativ 11 – Få din veninde med (`11-veninde.png`)
+- **Tekst på billedet:** Få din veninde med · I får begge et ekstra lod · re-former.dk
+- **Primærtekst:**
+  Reformer er sjovere sammen.
+  Skriv dig op, og send dit personlige link til en veninde. Skriver hun sig op via linket, får I begge et ekstra lod i lodtrækningen om de 200 founding-pladser. Højst 3 ekstra lodder pr. person.
+  Det er gratis at være med. Betingelser: [BETINGELSER]
+- **Overskrift:** Få din veninde med
+- **CTA:** Tilmeld dig
+- *Note: Bruges primært organisk og til retargeting/tak-side. I en kold annonce har modtageren endnu intet personligt link – derfor står "Skriv dig op" først.*
+
+### Kreativ 12 – Det er gratis (`12-gratis.png`)
+- **Tekst på billedet:** Skriv dig op · det er gratis · re-former.dk
+- **Primærtekst:**
+  Her bygger vi byens flotteste reformerstudie.
+  Skriv dig op, så er du med i puljen til de 200 founding-pladser. Det tager kort tid og er gratis.
+  Skriver du dig op før 1/1, får du et ekstra lod.
+  Betingelser: [BETINGELSER]
+- **Overskrift:** Skriv dig op – det er gratis
+- **CTA:** Tilmeld dig
+- *Note: Linjen om ekstra lod før 1/1 slettes fra 1/1-2027. Ret ikke en kørende annonce – lav en ny (ændringer nulstiller Metas læring).*
+
+### Gamle kreativer, der stadig kan bruges (ny primærtekst uden pris)
+**01 – Byggeriet** (`01-byggeriet.png`, tekst: Her bygger vi · Byens flotteste reformerstudie · Åbner i januar)
+  Her bygger vi byens flotteste reformerstudie.
+  Klasser hver time fra kl. 05 til 22 – når det passer dig, ikke når det passer ind i en holdplan.
+  Skriv dig op – så er du med i puljen til de 200 founding-pladser. Det er gratis.
+  Overskrift: RE·FORMER åbner i januar · CTA: Tilmeld dig
+
+**03 – Hver time** (`03-hver-time.png`)
+  Reformer, når det passer dig – ikke når det passer ind i en holdplan.
+  Klasser hver time fra kl. 05 til 22.
+  200 founding-pladser. Alle, der skriver sig op, er med i lodtrækningen. Det er gratis.
+  Overskrift: Reformer, når det passer dig · CTA: Tilmeld dig
+
+**04 – Kl. 05? Kl. 21? Ja.** (`04-kl5-kl21.png`)
+  Før arbejde, efter putning eller i frokostpausen.
+  Klasser hver time fra kl. 05 til 22.
+  Skriv dig op – så er du med i puljen til de 200 founding-pladser.
+  Overskrift: Træning, der passer ind · CTA: Tilmeld dig
+
+**05 – Aflyst? Aldrig.** (`05-aflyst-aldrig.png`)
+  Hos RE·FORMER bliver din klasse aldrig aflyst.
+  Klasser hver time fra kl. 05 til 22 – du træner, som du har planlagt.
+  Skriv dig op gratis og vær med i puljen til de 200 founding-pladser.
+  Overskrift: Vi aflyser aldrig · CTA: Tilmeld dig
+
+**07 – Fællesskab** (`07-faellesskab.png`, motiv: ægte foto fra ProRepubliQ's eget arkiv)
+  Reformer er sjovere sammen. Skriv dig op – og få din veninde med.
+  Klasser hver time fra kl. 05 til 22.
+  Overskrift: Bliv del af fællesskabet · CTA: Tilmeld dig
+
+**02 – John i rummet (video, skal optages)**
+  Talepunkter (Johns egne ord, ikke manus): Her bygger vi byens flotteste reformerstudie. Klasser hver time fra kl. 05 til 22. Vi aflyser aldrig. Vi har 200 founding-pladser, og dem trækker vi lod om blandt alle, der skriver sig op. Det er gratis. Få din veninde med.
+
+**Forslag til godkendelsesrækkefølge (én ad gangen):** 10 → 12 → 11 → 01 → 03 → 05 → 04 → 07 (+ video 02).
+
+---
+
+## P2. Lynformular (Meta Instant Form) – puljeversion
+
+*Kun hvis John vil teste lynformular som NYT annoncesæt. Leads skal have deres egen Zapier-trigger til liste 48 (ikke Pro-medlemsflowet), og samme felter som formular 133.*
+
+**Formulartype:** Højere intention.
+**Intro-overskrift:** Skriv dig op – det er gratis
+**Intro-tekst:**
+RE·FORMER åbner i januar med 12 reformere og klasser hver time fra kl. 05 til 22.
+Vi har 200 founding-pladser, og dem trækker vi lod om blandt alle, der skriver sig op. Alle har samme chance.
+Det er gratis og uforpligtende.
+
+**Kontaktfelter:** Fulde navn, e-mail, telefonnummer
+**Spørgsmål:**
+1. Er du medlem hos ProRepubliQ i dag? (Ja / Nej)
+2. Hvem inviterede dig? (valgfrit – navn eller e-mail)
+3. Hvornår vil du helst træne? (Tidlig morgen kl. 05–08 / Formiddag kl. 08–12 / Frokost og eftermiddag kl. 12–16 / Sen eftermiddag kl. 16–19 / Aften kl. 19–22)
+
+**Samtykke (tilpassede afkrydsninger, ikke sat på forhånd, frivillige):**
+- Ja tak, send mig nyheder og tilbud fra RE·FORMER Studio på e-mail.
+- Ja tak, også på SMS.
+*Man skal kunne være med i puljen uden at sætte kryds. Link til betingelser og privatlivspolitik.*
+
+**Tak-skærm:**
+- **Overskrift:** Du er med i puljen
+- **Tekst:** Få din veninde med – skriver hun sig op, får I begge et ekstra lod. Vi sender dig dit personlige link på mail.
+- **Knap:** Læs mere → re-former.dk
+*Note: "Vi sender dig dit personlige link på mail" må kun stå der, når personligt link er sat op og testet i velkomstmailen.*
+
+---
+
+## P3. Tekster til formular 133 og tak-side (til ActiveCampaign – ikke ændret)
+
+- **Overskrift:** Vær med i puljen
+- **Under:** 200 founding-pladser. Alle har samme chance.
+- **Knap:** Skriv mig op – gratis
+- **Tak-skærm:** Du er med i puljen. Få din veninde med – I får begge et ekstra lod. Knap: **Send til en veninde** ([PERSONLIGT LINK]). Lille tekst: Højst 3 ekstra lodder. Se betingelser.
+
+---
+
+## P4. Opslag til ProRepubliQ's Facebook-gruppe og RE·FORMER's sider
+
+*Ægte billeder/video fra lokalet. Ingen opslag søndag aften. Ingen pris, ingen dato. Link til betingelser i hvert opslag.*
+
+### Opslag A – fre 25/12 eller lør 26/12 – Rolig juledag
+> Glædelig jul fra os 🎄
+>
+> Når julemaden har lagt sig: Hvornår ville DU helst tage en reformer-klasse i det nye år?
+> Kl. 05 før arbejde? Kl. 12 i frokostpausen? Kl. 21, når der er ro derhjemme?
+>
+> Hos RE·FORMER er der en klasse hver time fra 05 til 22. Skriv dit tidspunkt i kommentarerne 👇
+> Har du ikke skrevet dig op endnu? Det er gratis: re-former.dk
+
+*(Kommentarer giver ikke lodder – spørgsmålet er kun til samtale.)*
+
+### Opslag B – man 28/12 – Puljen forklaret
+> Mange har spurgt, hvordan de 200 founding-pladser bliver fordelt. Her er svaret:
+>
+> Vi trækker lod blandt alle, der har skrevet sig op. Det er ligegyldigt, hvornår du skrev dig op – **alle har samme chance.** Ingen venteliste, ingen kø.
+>
+> Det er gratis og uforpligtende at være med.
+> Skriver du dig op før 1/1, får du et ekstra lod.
+>
+> Skriv dig op: re-former.dk
+> Betingelser: [BETINGELSER]
+
+### Opslag C – tir 29/12 eller ons 30/12 – Få din veninde med
+> Reformer er sjovere sammen 💛
+>
+> Er du skrevet op? Så send dit personlige link til en veninde. Skriver hun sig op via linket, får I begge et ekstra lod i lodtrækningen om de 200 founding-pladser. Højst 3 ekstra lodder pr. person.
+>
+> Dit link står i mailen, du fik, da du skrev dig op.
+> Ikke skrevet op endnu? re-former.dk
+> Betingelser: [BETINGELSER]
+
+*Note: Velkomstmailen indeholder i dag intet personligt link. Opslag C må først bruges, når linket er sat op og testet (eller når mailen til de tilmeldte i `udkast-mail-sms-pro-medlemmer.md` P1 er sendt).*
+
+### Opslag D – tor 31/12 (formiddag) – Sidste dag for det ekstra lod
+> Sidste dag i 2026 🥂
+>
+> Skriver du dig op i dag, får du et ekstra lod i lodtrækningen om de 200 founding-pladser. (Du er med i puljen, uanset hvornår du skriver dig op – det ekstra lod for tidlig tilmelding gælder til og med i dag.)
+>
+> Klasser hver time fra kl. 05 til 22. Vi aflyser aldrig.
+> Gratis og uforpligtende: re-former.dk
+> Betingelser: [BETINGELSER]
+
+*Note: "Sidste dag" er kun sandt, hvis John holder fast i, at det tidlige lod stopper ved udgangen af 31/12. Det må ikke forlænges bagefter.*
+
+### Opslag E – fre 1/1 – Nytår
+> Godt nytår fra os alle 🥂
+>
+> Skal 2027 være året, hvor træningen passer ind? Reformer hver time fra kl. 05 til 22 – når det passer dig, ikke når det passer ind i en holdplan.
+>
+> 200 founding-pladser. Alle, der skriver sig op, er med i lodtrækningen. Få din veninde med – så får I begge et ekstra lod.
+> re-former.dk · Betingelser: [BETINGELSER]
+
+### Opslag F – januar (fx man 4/1 og løbende) – Byggeriet
+> Et kig ind i RE·FORMER 👀 [video fra lokalet under ombygning]
+>
+> Her bygger vi byens flotteste reformerstudie. 12 reformere, klasser hver time fra 05 til 22. Og et løfte: Vi aflyser aldrig.
+>
+> Er du med i puljen til de 200 founding-pladser? Det er gratis: re-former.dk
+
+*Tilmeldingstal må kun nævnes, hvis det er ægte og hentet fra liste 48 samme dag.*
+
+---
+
+## P5. Instagram story-tekster (ultrakorte)
+
+1. **200 pladser. Alle har samme chance.** – link-sticker: re-former.dk
+2. **Skriv dig op. Det er gratis.** – link-sticker: re-former.dk
+3. **Få din veninde med.** – undertekst: I får begge et ekstra lod
+4. **Du er med i puljen?** **Send til en veninde.** – til dem, der er skrevet op
+5. **Reformer hver time. 05–22.** – link-sticker: re-former.dk
+
+Ingen nedtællings-sticker (der er ingen dato). Ingen "del for at deltage".
+
+---
+
+## P6. Ting John skal tage stilling til (puljefasen)
+1. Betingelser for lodtrækningen skal skrives og have et link ([BETINGELSER]), før noget udgives.
+2. Personligt link + "Henvist af"-felt i ActiveCampaign skal testes, før kreativ 11/opslag C bruges.
+3. Tæller det tidlige lod (før 1/1) med i loftet på 3 ekstra lodder?
+4. Lynformular som nyt annoncesæt – ja/nej?
+5. Kører lodtrækningen om "1 måned gratis reformer" stadig? Den er bevidst ikke nævnt i puljeteksterne, før det er bekræftet.
+
+---
+---
+
+# ARKIV – salgsfase (bruges ikke nu)
+
+*Alt herunder er skrevet til salg med pris, webshop og "først til mølle" (17/12 og 21/12-2026). Det må ikke bruges i puljefasen. Gemmes til salgsfasen. Kreativ 06, 08 og 09 er slettet fra `kreativer/`.*
+
+## Re-Former – udkast til annoncer, lynformular og opslag (salgsfase)
+
 Udkast 17/12-2026, **opdateret 21/12-2026 (mandag)** med Johns beslutninger: Vi sælger ikke før jul. Kampagnen kører som **"Nytårsgave til dig selv"** fra tirsdag 22/12 (tidligst, når webshoppen er klar). **Salget lukker, når alle 200 pladser er solgt** – ingen dato. **Intet er oprettet eller publiceret.** Kreativer godkendes én ad gangen af John.
 
 Pladsholdere der skal udfyldes før brug:

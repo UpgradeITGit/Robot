@@ -35,4 +35,4 @@ Bygger på: analyse-founding-liste.md, forslag-pulje-og-henvisning.md, plan-fler
 
 ## Kreativer i denne fase
 - 01 og 03–05 kan bruges med ny knap ("Skriv dig op – gratis").
-- 06, 08 og 09 (pris, køb og "først til mølle") kan ikke bruges, fordi de ikke passer med puljen.
+- 06, 08 og 09 (pris, køb og "først til mølle") er slettet 24/12. Erstattet af 10-puljen, 11-veninde og 12-gratis (større logo på alle kreativer).

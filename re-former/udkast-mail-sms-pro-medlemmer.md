@@ -1,4 +1,194 @@
-# Re-Former: mail, SMS og opkald til Pro-medlemmer (UDKAST)
+# Re-Former: mail, SMS og opkald (UDKAST)
+
+# PULJEFASE – gælder nu (opdateret 24/12-2026)
+
+**Status:** Udkast til Johns godkendelse. Intet er sendt, oprettet eller ændret i ActiveCampaign, Flexybox eller andre systemer.
+
+**Johns beslutning 24/12:** De 200 founding-pladser fordeles ved **lodtrækning blandt alle tilmeldte**. Ingen venteliste, ingen "først til mølle". Fasen er "Skriv dig op – gratis" **uden pris og uden åbningsdato** (meldes ud tættere på åbningen i januar 2027).
+Ekstra lodder: veninde, der selv skriver sig op via dit personlige link = ét ekstra lod til jer begge. Tilmelding før 1/1-2027 = ét ekstra lod. Højst 3 ekstra lodder pr. person.
+
+**Regler i alle mails og SMS'er i denne fase**
+- Ingen pris, ingen webshop, ingen "sikr din plads", ingen "først til mølle", ingen "[ANTAL] af 200 tilbage", ingen dato.
+- Man "trækkes ud til en founding-plads" (retten til at købe den, når salget åbner) – man "vinder" ikke en plads.
+- Altid "send til en veninde" – aldrig "del for at deltage". Vi skriver ikke selv til venindens mail eller telefon; det gør den tilmeldte selv.
+- Afmeldingslink i hver mail. "Afmeld: STOP" i hver SMS.
+- **SMS: Kun udkast. Der kræves registreret SMS-samtykke, før der sendes.** På liste 48 har 0 af ca. 190 givet SMS-samtykke (formular 133 spørger ikke om det). Ingen SMS må sendes, før formularen har en frivillig SMS-afkrydsning, og kun til dem, der har sat kryds (eller som allerede har givet samtykke til SMS fra ProRepubliQ – det skal John bekræfte pr. modtagergruppe).
+- **Mail til de ca. 190 på listen:** De skrev sig op uden samtykkeafkrydsning. Beskeder om selve puljen, som de har bedt om, er sandsynligvis i orden – bredere nyhedsbreve er usikre. Spørg en advokat (se `forslag-pulje-og-henvisning.md` afsnit 3d).
+- Ingen udsendelser 24.–26./12 og aldrig søndag aften.
+
+**Udsendelsesplan (forslag – alt kræver Johns OK)**
+| Dag | Hvad | Til hvem | Kanal |
+|---|---|---|---|
+| Man 28/12 formiddag | P1: "Du er med i puljen – få din veninde med" | Liste 48 (ca. 190) | Mail |
+| Man 28/12 | P2: Ny velkomstmail (erstatter automation 415's tekst) | Alle nye tilmeldte, automatisk | Mail |
+| Man 28/12 formiddag | P3: "Du skal også have en chance" | Aktive Pro-medlemmer, der ikke er på liste 48 (ca. 357) | Mail |
+| Tor 31/12 formiddag | P5b: SMS – kun med registreret samtykke | Pro-medlemmer, ikke tilmeldt | SMS (udkast) |
+| Fre 8/1 | P4: Påmindelse "få din veninde med" | Liste 48 | Mail |
+
+---
+
+## P1. Mail til alle på listen: "Du er med i puljen" (man 28/12 formiddag)
+
+**Emnelinje, 3 varianter**
+- A: Du er med i puljen 🎉
+- B: Tag en veninde med i puljen
+- C: Sådan fordeler vi de 200 founding-pladser
+
+**Preheader:** Alle har samme chance. Og du kan få et ekstra lod.
+
+**Mailtekst**
+
+Hej [FORNAVN]
+
+Tak, fordi du har skrevet dig op til RE·FORMER. **Du er med i puljen.**
+
+Mange har spurgt, hvordan de 200 founding-pladser bliver fordelt. Svaret er: **Vi trækker lod blandt alle, der har skrevet sig op.** Det er ligegyldigt, hvornår man skrev sig op – alle har samme chance. Ingen venteliste, ingen kø.
+
+**Få din veninde med**
+Reformer er sjovere sammen. Send dit personlige link til en veninde. Skriver hun sig op via linket, får I begge et ekstra lod.
+
+**[Knap] Send mit link til en veninde** → [PERSONLIGT LINK]
+
+Du har allerede ét ekstra lod, fordi du skrev dig op før 1/1. Du kan højst få 3 ekstra lodder.
+
+Vi melder pris og åbningsdato ud, når vi kommer tættere på åbningen i januar. Indtil da bygger vi videre på byens flotteste reformerstudie – med klasser hver time fra kl. 05 til 22. Vi aflyser aldrig.
+
+**Vil du have nyheder fra os?** [Knap/afkrydsning: Ja tak, send mig nyheder og tilbud fra RE·FORMER Studio på mail] *(frivilligt – du er med i puljen uanset hvad)*
+
+Kærlig hilsen
+John
+RE·FORMER Studio Haderslev
+
+*Betingelser for lodtrækningen: [BETINGELSER]. Afmeld: [AFMELDINGSLINK]*
+
+*Note: Linjen "Du har allerede ét ekstra lod" er kun sand, hvis John bekræfter reglen om tidligt lod, og mailen sendes til dem, der skrev sig op før 1/1. Knappen kræver, at personligt link er sat op og testet i ActiveCampaign.*
+
+---
+
+## P2. Ny velkomstmail til nye tilmeldte (erstatter teksten i automation 415, når John siger go)
+
+**Emnelinje:** Du er med i puljen
+**Preheader:** 200 founding-pladser. Alle har samme chance.
+
+Hej [FORNAVN]
+
+Du er med i puljen til de 200 founding-pladser hos RE·FORMER. Vi trækker lod blandt alle, der har skrevet sig op – alle har samme chance.
+
+**Få din veninde med:** Send dit personlige link til en veninde. Skriver hun sig op via linket, får I begge et ekstra lod (højst 3 ekstra lodder pr. person).
+
+**[Knap] Send til en veninde** → [PERSONLIGT LINK]
+
+Vi melder pris og åbningsdato ud tættere på åbningen i januar.
+
+Klasser hver time fra kl. 05 til 22 – når det passer dig, ikke når det passer ind i en holdplan.
+
+Kærlig hilsen
+John, RE·FORMER
+
+*Betingelser: [BETINGELSER]. Afmeld: [AFMELDINGSLINK]*
+
+*Version før 1/1: tilføj "Du har skrevet dig op før 1/1 og får derfor et ekstra lod." Fjernes fra 1/1-2027.*
+
+---
+
+## P3. Mail til aktive Pro-medlemmer, der ikke er skrevet op (man 28/12 formiddag)
+
+*Segment: aktive Pro-medlemmer minus liste 48. Kun til dem, I har mail-samtykke til.*
+
+**Emnelinje, 2 varianter**
+- A: Du skal også have en chance, [FORNAVN]
+- B: 200 founding-pladser – alle har samme chance
+
+**Preheader:** Det er gratis at være med i puljen.
+
+Hej [FORNAVN]
+
+Du har sikkert hørt, at vi bygger RE·FORMER – et reformer-pilatesstudie i samme bygning som ProRepubliQ, med klasser hver time fra kl. 05 til 22.
+
+Vi har 200 founding-pladser, og **vi trækker lod om dem blandt alle, der skriver sig op.** Som medlem skal du selvfølgelig også have en chance.
+
+Det er gratis og uforpligtende at skrive sig op. Skriver du dig op før 1/1, får du et ekstra lod.
+
+**[Knap] Skriv mig op – gratis** → [LINK]
+
+Og tag gerne en veninde med – skriver hun sig op via dit link, får I begge et ekstra lod.
+
+Kærlig hilsen
+John
+
+*Betingelser: [BETINGELSER]. Afmeld: [AFMELDINGSLINK]*
+
+---
+
+## P4. Påmindelse til listen: "Få din veninde med" (fre 8/1)
+
+**Emnelinje:** Har du sendt dit link til en veninde?
+**Preheader:** I får begge et ekstra lod.
+
+Hej [FORNAVN]
+
+Du er stadig med i puljen til de 200 founding-pladser.
+
+Kender du én, der også skal prøve reformer? Send hende dit link. Skriver hun sig op via linket, får I begge et ekstra lod (højst 3 ekstra lodder pr. person).
+
+**[Knap] Send til en veninde** → [PERSONLIGT LINK]
+
+John
+
+*Betingelser: [BETINGELSER]. Afmeld: [AFMELDINGSLINK]*
+
+---
+
+## P5. SMS – KUN UDKAST (kræver registreret SMS-samtykke)
+
+**Må ikke sendes, før der er registreret SMS-samtykke hos modtagerne.** I dag har 0 på liste 48 samtykke. Alle tegn er GSM-7 ("·" er ikke med, derfor står der "RE-FORMER"). Antal tegn er talt med pladsholderne som tekst.
+
+**P5a. Til tilmeldte med SMS-samtykke** (127 tegn inkl. "[LINK]" – linket må højst fylde 39 tegn):
+> Du er med i RE-FORMER-puljen. Send dit link til en veninde. Skriver hun sig op, får I begge et ekstra lod: [LINK] Afmeld: STOP
+
+**P5b. Til Pro-medlemmer, der ikke er tilmeldt, med SMS-samtykke** (131 tegn inkl. "[FORNAVN]" og "[LINK]". Med et navn på 10 tegn må linket højst fylde 34 tegn):
+> Hej [FORNAVN]. RE-FORMER: 200 founding-pladser, og alle tilmeldte har samme chance. Skriv dig op gratis: [LINK] /John. Afmeld: STOP
+
+*SMS-afsendernavn skal besluttes. Ingen SMS i julen eller søndag aften.*
+
+---
+
+## P6. Kort pitch i receptionen/ved opkald (puljefasen)
+
+1. "Har du skrevet dig op til RE·FORMER? Det er gratis."
+2. "Vi har 200 founding-pladser, og vi trækker lod blandt alle, der er skrevet op. Alle har samme chance."
+3. "Tag din veninde med – skriver hun sig op via dit link, får I begge et ekstra lod."
+4. Spørger de om pris eller åbning: "Det melder vi ud tættere på åbningen i januar. Er du skrevet op, hører du det først."
+5. Spørger de om tider: "Der er en klasse hver time fra kl. 05 til 22. Og vi aflyser aldrig."
+
+*Personalet må ikke love en plads eller en pris.*
+
+---
+
+## P7. Pladsholdere og spørgsmål til John (puljefasen)
+
+| Pladsholder | Hvad skal ind |
+|---|---|
+| [FORNAVN] | Flettefelt |
+| [LINK] | Tilmeldingssiden (kort link af hensyn til SMS) |
+| [PERSONLIGT LINK] | Den tilmeldtes eget henvisningslink (flettefelt – skal sættes op og testes) |
+| [BETINGELSER] | Link til betingelser for lodtrækningen |
+| [AFMELDINGSLINK] | ActiveCampaigns afmeldingslink |
+
+1. Må P1 sendes til de ca. 190, der skrev sig op uden samtykkeafkrydsning? (Advokat.)
+2. Tæller det tidlige lod med i loftet på 3?
+3. Afsender: RE·FORMER Studio eller ProRepubliQ (juridisk afsender)?
+4. Har Pro-medlemmerne givet SMS-samtykke, der også dækker RE·FORMER? Ellers sendes P5b ikke.
+5. Skal mailen nævne lodtrækningen om "1 måned gratis reformer"? Den er udeladt, indtil den er bekræftet.
+
+---
+---
+
+# ARKIV – salgsfase (bruges ikke nu)
+
+*Alt herunder er skrevet til salg med pris, webshop og "først til mølle" (17/12 og 21/12-2026). Det må ikke bruges i puljefasen. Gemmes til salgsfasen.*
+
+## Re-Former: mail, SMS og opkald til Pro-medlemmer (UDKAST) – salgsfase
 
 Status: udkast til Johns godkendelse. Intet er sendt eller oprettet nogen steder.
 **Opdateret 21/12-2026:** Vi sælger ikke før jul. Kampagnen er flyttet til nytår ("Nytårsgave til dig selv"). Salget starter tidligst tirsdag 22/12, når webshoppen er klar. **Founding-salget lukker, når alle 200 pladser er solgt** (besluttet af John 21/12). Ingen dato. Knaphed bygger kun på ægte tal fra Flexybox.

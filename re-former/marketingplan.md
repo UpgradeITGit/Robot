@@ -1,5 +1,63 @@
 # Re-Former – lanceringsplan: 200 founding members (nytårskampagne)
 
+## STATUS 24/12: Puljefase + lodtrækning
+
+**Dette afsnit gælder nu og erstatter salgs- og "først til mølle"-logikken længere nede.** Besluttet af John 24/12-2026. Intet er udgivet, sendt eller ændret i nogen systemer – alt er udkast til Johns godkendelse.
+
+**Sådan fordeles de 200 founding-pladser**
+- Der trækkes **lod blandt alle tilmeldte** på founding-listen (ActiveCampaign liste 48). Det er ligegyldigt, hvornår man skrev sig op.
+- **Ingen venteliste og ingen "først til mølle".** Ordene "først til mølle", "[ANTAL] af 200 tilbage", "sikr din plads" og "salget lukker" bruges ikke i denne fase.
+- "200 founding-pladser" er sandt og fast. Der kommer ikke flere founding-pladser bagefter med samme navn.
+- Fasen nu er **"Skriv dig op – det er gratis"**. **Ingen pris og ingen åbningsdato** i tekster. Pris og dato meldes ud tættere på åbningen i januar 2027.
+- Det er gratis og uforpligtende at være med i puljen. Der kræves intet køb for at få lodder (ellers kan det blive et spil med indsats, se `forslag-pulje-og-henvisning.md` afsnit 3a).
+
+**Ekstra lodder**
+- **Få din veninde med:** Når en veninde selv skriver sig op via dit personlige link, får I begge ét ekstra lod.
+- **Tidlig tilmelding:** Skriver du dig op før 1/1-2027, får du ét ekstra lod.
+- Højst 3 ekstra lodder pr. person.
+- Ekstra lod gives KUN for en veninde, der selv skriver sig op. Aldrig for deling, like, tag eller kommentar (Metas regler).
+- Formuler altid **"send til en veninde"** – aldrig "del for at deltage".
+
+**Budskaber i denne fase (ultrakorte, læsbare ved ca. 100 px)**
+- "Skriv dig op – gratis"
+- "Du er med i puljen"
+- "200 pladser. Alle har samme chance."
+- "Få din veninde med – I får begge et ekstra lod"
+- Stadig gyldige: "Reformer hver time. 05–22.", "Kl. 05? Kl. 21? Ja.", "Aflyst? Aldrig.", "Vi aflyser aldrig", "Når det passer dig – ikke når det passer ind i en holdplan", "Her bygger vi byens flotteste reformerstudie"
+- Lodtrækningsvinklen må aldrig love noget usandt: Man "trækkes ud til en founding-plads" (retten til at købe den, når salget åbner) – man "vinder" ikke en gratis plads.
+
+**Kreativer i denne fase** (`kreativer/`, tegnet 24/12 med større logo på alle)
+- Nye: `10-puljen.png` (200 pladser / Alle har samme chance), `11-veninde.png` (Få din veninde med / I får begge et ekstra lod), `12-gratis.png` (Skriv dig op / det er gratis)
+- Kan bruges: 01, 03, 04, 05, 07 med CTA "Tilmeld dig" og primærtekst uden pris
+- Udgået og slettet: 06 (prislås), 08 (nytårsgave + pris), 09 (først til mølle)
+
+**Tekster til denne fase**
+- Annoncer, opslag, stories: `udkast-annoncer-og-opslag.md` (øverst)
+- Mail og SMS: `udkast-mail-sms-pro-medlemmer.md` (øverst). SMS kun som udkast – der er 0 registrerede SMS-samtykker på liste 48
+- Presse: `udkast-pressemeddelelse.md` (øverst)
+- Plan for flere tilmeldte: `samlet-plan-flere-tilmeldte.md` og `plan-flere-tilmeldte.md`
+
+**Skal på plads, før der skubbes på** (fra `samlet-plan-flere-tilmeldte.md`)
+1. Formular 133: to frivillige afkrydsninger (mail og SMS), som ikke er sat på forhånd. Man skal kunne være med i puljen uden at sætte kryds.
+2. Tak-tekst: "Du er med i puljen" i stedet for "Du er nu på listen som founding member".
+3. Formular 134 ("Din plads er reserveret") må ikke bruges.
+4. Personligt link + skjult felt "Henvist af" og fallback-felt "Hvem inviterede dig?" (skal testes i ActiveCampaign).
+5. Betingelser for lodtrækningen: gratis, hvordan der trækkes, ekstra lodder og loft, hvad der sker, hvis en udtrukket ikke køber, og at Meta ikke står bag konkurrencen.
+6. Revisor/advokat: Er en founding-plads (retten til at købe) en "gevinst" i afgiftsmæssig forstand? Samtykke for de ca. 190, der allerede står på listen.
+7. Landingssiden: tjek, at den gamle pris (3.500 kr.) er væk.
+
+**Åbne spørgsmål til John**
+1. Tæller "tidlig tilmelding før 1/1" med i loftet på 3 ekstra lodder, eller kommer det oveni?
+2. Hvad sker der, hvis en, der er trukket ud, ikke køber? Forslag: der trækkes videre blandt resten, til alle 200 er solgt. Skal stå i betingelserne.
+3. Hvor lang tid får en udtrukket til at købe (fx 48 timer)?
+4. Kører lodtrækningen om "1 måned gratis reformer" stadig ved siden af? Den er ikke nævnt i de nye udkast, før det er bekræftet.
+5. Tæller pladser til influencere med i de 200?
+
+**Gemt til salgsfasen:** Afsnit 2 (prismodel), dele af 3, 4, 5, 6, 7, 8 og 9 nedenfor er skrevet til salg med pris og "først til mølle". De er markeret **[GEMMES TIL SALGSFASEN]** og må ikke bruges i puljefasen. Afsnit 1 (fakta) gælder stadig.
+
+---
+
+*Oprindelig indledning (salgsfase – [GEMMES TIL SALGSFASEN]):*
 Udarbejdet 17/12-2026 (torsdag). **Opdateret 21/12-2026 (mandag): John har besluttet, at vi IKKE sælger før jul – det er for sent. Kampagnen er flyttet til nytår: "Nytårsgave til dig selv".**
 Salgsstart: tidligst tirsdag 22/12, når webshoppen er klar. **Salget lukker, når alle 200 pladser er solgt** (besluttet af John 21/12). Ingen dato. Knaphed bygger kun på ægte tal: "[ANTAL] af 200 tilbage" fra Flexybox.
 Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre andet står.
@@ -55,7 +113,9 @@ Status: Udkast til godkendelse. Alle priser er forslag og inkl. moms, medmindre 
 
 ---
 
-## 2. Prismodel (LÅST 17/12-2026)
+## 2. Prismodel (LÅST 17/12-2026) – [GEMMES TIL SALGSFASEN]
+
+*Pris (349 kr. osv.) må ikke stå i nogen tekst i puljefasen.*
 
 Konkurrent-anker: Fit&Sund+ Haderslev 599 kr./md (over 30) for fitness + ubegrænset reformer + åbent 04.30–23. Men kun ca. 18 reformerhold/uge, 13 % aflyst.
 
@@ -99,6 +159,8 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 
 ## 3. Budskab og positionering
 
+*Kerneløftet og argument 1, 2 og 4 gælder stadig. Argument 3 (prislås), "Nytårsgave til dig selv" med pris og "Kun 200 – først til mølle" / "[ANTAL] af 200 tilbage" er [GEMMES TIL SALGSFASEN]. Se STATUS 24/12 øverst for budskaberne nu.*
+
 **Kerneløfte (Re-Former, selvstændigt brand):**
 > Reformer, når det passer DIG. Ny klasse hver time fra kl. 05 til 22.
 
@@ -123,7 +185,9 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 
 ---
 
-## 4. Kanaler
+## 4. Kanaler – [GEMMES TIL SALGSFASEN]
+
+*Skrevet til salg via webshop. Kanalerne i puljefasen står i `samlet-plan-flere-tilmeldte.md`.*
 
 | Kanal | Målgruppe | Hvad |
 |---|---|---|
@@ -138,7 +202,9 @@ Se regnearket `re-former-prisberegner.xlsx` (justerbart). Tal opdateret 17/12:
 
 ---
 
-## 5. Dag-for-dag plan (ny, 21/12-2026: nytårskampagne)
+## 5. Dag-for-dag plan (21/12-2026: nytårskampagne) – [GEMMES TIL SALGSFASEN]
+
+*Erstattet af kalenderen i `plan-flere-tilmeldte.md` afsnit 5 (puljefasen).*
 
 Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organisk, lille budget), hårdt tryk 27.–31./12 med "Nytårsgave til dig selv", derefter fortsat salg ind i januar, til alle 200 er solgt. Ingen planlagte opgaver søndag aften (27/12).
 
@@ -204,7 +270,9 @@ Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organ
 
 ---
 
-## 6. Budget (5.000–15.000 kr.)
+## 6. Budget (5.000–15.000 kr.) – [GEMMES TIL SALGSFASEN]
+
+*Puljefasen: den godkendte Meta-annonce (maks. 1.000 kr. til 11/1-2027), se `plan-flere-tilmeldte.md` afsnit 2.*
 
 | Post | Forslag |
 |---|---|
@@ -216,7 +284,9 @@ Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organ
 
 ---
 
-## 7. Mål og tælling
+## 7. Mål og tælling – [GEMMES TIL SALGSFASEN]
+
+*Puljefasen: mål 500+ tilmeldte, daglig optælling fra liste 48.*
 
 - 200 founding i alt, fordelt fx: 80 fra Pro-medlemmer (tilkøb), 100 nye, 20 gavekort (forslag til fordeling, ikke en prognose; gavekort er nu sekundært)
 - Daglig optælling fra Flexybox (salg pr. produkt) – kan sættes op som automatisk morgenrapport
@@ -224,7 +294,7 @@ Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organ
 
 ---
 
-## 8. Booking-regler (beskytter prime time)
+## 8. Booking-regler (beskytter prime time) – [GEMMES TIL SALGSFASEN]
 
 - Pro-tilkøb (4/md): max 1 fremtidig booking ad gangen
 - Unlimited/founding: max 3 fremtidige bookinger ad gangen
@@ -233,7 +303,7 @@ Princip: Vi sælger ikke ind i julen. Rolig omkring jul (24.–26./12: kun organ
 
 ---
 
-## 9. Åbne spørgsmål (skal besvares før salgsstart)
+## 9. Åbne spørgsmål (skal besvares før salgsstart) – [GEMMES TIL SALGSFASEN]
 
 1. Er Re-Formers CVR oprettet i Flexybox, så pengene lander det rigtige sted?
 2. Seneste realistiske åbningsdato, vi kan love (til refusionsgarantien)?
