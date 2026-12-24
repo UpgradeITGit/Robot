@@ -2,6 +2,7 @@
 /* RE·FORMER: antal i puljen (aktive kontakter på ActiveCampaign-liste 48).
    Henter tallet på serveren, så API-nøglen aldrig kommer ud i browseren.
    Svaret caches i 5 minutter. Nøglen ligger i taeller-config.php (ikke i git). */
+ini_set('display_errors', '0');
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: public, max-age=60');
 
@@ -26,7 +27,7 @@ curl_setopt_array($ch, [
 ]);
 $svar = curl_exec($ch);
 $kode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-curl_close($ch);
+unset($ch);
 
 $data = json_decode((string)$svar, true);
 if ($kode !== 200 || !isset($data['meta']['total'])) {
