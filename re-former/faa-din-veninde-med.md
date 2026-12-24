@@ -73,6 +73,6 @@ Emne: **Få din veninde med – I får begge et ekstra lod**
   - Personligt link: `https://re-former.dk/?ref=%SUBSCRIBERID%` (kontakt-ID). Testet i preview: rendrede som `?ref=2662` for en rigtig kontakt.
 - **Velkomstmailen (automation 415, kampagne 710) er rettet:**
   - "Kun 200 founding members" → "Du er med i puljen" + lodtræknings-tekst.
-  - Ny sektion "Få din veninde med" med knap og udskrevet link `?ref=%SUBSCRIBERID%`.
+  - Ny sektion "Få din veninde med" med knap og grå linje "Eller kopiér dit link: …?ref=%SUBSCRIBERID%" (begge rettet 24/12 kl. 12:30).
   - "kl. 5" → "kl. 05".
 - **Lodtrækning:** `lodtraekning.py` matcher `ref` mod både kontakt-ID og `min_kode` (fra hjemmesidens del-knap). Begge slags links tæller.
